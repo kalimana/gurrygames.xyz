@@ -423,63 +423,63 @@
       --line-2:rgba(255,255,255,.075)
     }
 
-    .safeline{display:flex;gap:11px;align-items:flex-start;margin:30px 0 0;padding:13px 16px;border:1px solid rgba(74,222,128,.28);background:rgba(74,222,128,.07);border-radius:12px;font-size:.92rem;color:#cdebd8}
-    .safeline::before{content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--ok);color:#06240f;font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
-    .safeline b{color:#fff}
-    .safeline a{color:#b6f5cd;text-decoration:underline;text-underline-offset:2px}
+    .note{display:flex;gap:11px;align-items:flex-start;margin:30px 0 0;padding:13px 16px;border:1px solid rgba(74,222,128,.28);background:rgba(74,222,128,.07);border-radius:12px;font-size:.92rem;color:#cdebd8}
+    .note::before{content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--ok);color:#06240f;font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .note b{color:#fff}
+    .note a{color:#b6f5cd;text-decoration:underline;text-underline-offset:2px}
 
-    .gamecard{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(38,28,52,.85),rgba(18,14,28,.9));box-shadow:0 26px 70px rgba(0,0,0,.55)}
-    .gamecard .cover{width:100%;border-radius:11px;display:block;border:1px solid rgba(255,255,255,.14)}
+    .gamebox{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(38,28,52,.85),rgba(18,14,28,.9));box-shadow:0 26px 70px rgba(0,0,0,.55)}
+    .gamebox .cover{width:100%;border-radius:11px;display:block;border:1px solid rgba(255,255,255,.14)}
     @media (max-width:720px){
-      .gamecard{grid-template-columns:1fr;gap:16px}
-      .gamecard .cover{max-width:190px}
-      .ghead h3{font-size:1.25rem}
+      .gamebox{grid-template-columns:1fr;gap:16px}
+      .gamebox .cover{max-width:190px}
+      .title-row h3{font-size:1.25rem}
     }
-    .ghead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-    .ghead h3{font-family:Oswald,sans-serif;font-size:1.45rem;letter-spacing:.3px;margin:0;background:none;color:#fff}
-    .gscore{font-size:.86rem;color:#ffc94d;white-space:nowrap}
-    .gscore span{color:var(--muted);margin-left:4px}
-    .chips{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 16px}
-    .chip{font-size:.77rem;border:1px solid var(--line);background:var(--card-2);border-radius:999px;padding:4px 11px;color:#cfc6dd;white-space:nowrap}
-    .chip.ok{background:rgba(74,222,128,.1);border-color:rgba(74,222,128,.3);color:#bff5d3}
-    .gline{color:var(--muted);font-size:.88rem;margin:0 0 14px;line-height:1.55}
+    .title-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+    .title-row h3{font-family:Oswald,sans-serif;font-size:1.45rem;letter-spacing:.3px;margin:0;background:none;color:#fff}
+    .rating{font-size:.86rem;color:#ffc94d;white-space:nowrap}
+    .rating span{color:var(--muted);margin-left:4px}
+    .tags{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 16px}
+    .tag{font-size:.77rem;border:1px solid var(--line);background:var(--card-2);border-radius:999px;padding:4px 11px;color:#cfc6dd;white-space:nowrap}
+    .tag.ok{background:rgba(74,222,128,.1);border-color:rgba(74,222,128,.3);color:#bff5d3}
+    .blurb{color:var(--muted);font-size:.88rem;margin:0 0 14px;line-height:1.55}
 
     #downloadTrigger{display:block;width:100%;border:none;border-radius:11px;padding:17px 20px;font-size:1.1rem;font-weight:800;letter-spacing:.3px;cursor:pointer;transition:.2s}
     #downloadTrigger:disabled{background:rgba(255,255,255,.08);color:#8d86a0;cursor:not-allowed;box-shadow:none}
     #downloadTrigger:not(:disabled){box-shadow:0 14px 40px rgba(255,40,80,.34)}
     #downloadTrigger:not(:disabled):hover{transform:translateY(-1px);box-shadow:0 18px 50px rgba(255,40,80,.45)}
-    .gate{display:flex;gap:9px;align-items:flex-start;margin-top:12px;font-size:.85rem;color:var(--muted);cursor:pointer}
-    .gate input{width:17px;height:17px;margin-top:2px;accent-color:var(--ok);flex:0 0 auto;cursor:pointer}
-    .gfoot{margin-top:12px;font-size:.79rem;color:#7d7690}
-    .gfoot b{color:#b3a9c6;font-weight:600}
+    .agree{display:flex;gap:9px;align-items:flex-start;margin-top:12px;font-size:.85rem;color:var(--muted);cursor:pointer}
+    .agree input{width:17px;height:17px;margin-top:2px;accent-color:var(--ok);flex:0 0 auto;cursor:pointer}
+    .proof{margin-top:12px;font-size:.79rem;color:#7d7690}
+    .proof b{color:#b3a9c6;font-weight:600}
 
-    details.nerd{margin-top:14px;border-top:1px solid var(--line-2);padding-top:12px;font-size:.8rem;color:#8d86a0}
-    details.nerd summary{cursor:pointer;list-style:none;color:#a79cbd;font-weight:600}
-    details.nerd summary::-webkit-details-marker{display:none}
-    details.nerd summary::before{content:"▸ ";color:var(--accent)}
-    details.nerd[open] summary::before{content:"▾ "}
-    details.nerd p{margin:9px 0 0;line-height:1.6}
-    details.nerd code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.45);border:1px solid var(--line-2);border-radius:5px;padding:1px 5px;font-size:.88em;color:#ffcfcf;word-break:break-all}
-    details.nerd a{color:#9fb6ff}
+    details.fineprint{margin-top:14px;border-top:1px solid var(--line-2);padding-top:12px;font-size:.8rem;color:#8d86a0}
+    details.fineprint summary{cursor:pointer;list-style:none;color:#a79cbd;font-weight:600}
+    details.fineprint summary::-webkit-details-marker{display:none}
+    details.fineprint summary::before{content:"▸ ";color:var(--accent)}
+    details.fineprint[open] summary::before{content:"▾ "}
+    details.fineprint p{margin:9px 0 0;line-height:1.6}
+    details.fineprint code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.45);border:1px solid var(--line-2);border-radius:5px;padding:1px 5px;font-size:.88em;color:#ffcfcf;word-break:break-all}
+    details.fineprint a{color:#9fb6ff}
 
-    .facade{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:760px}
-    .facade img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.92;transition:.25s}
-    .facade:hover img{opacity:1;transform:scale(1.015)}
-    .facade .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-    .facade .play i{width:66px;height:66px;border-radius:50%;background:rgba(255,0,51,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.5);transition:.2s}
-    .facade .play i::before{content:"";width:0;height:0;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
-    .facade:hover .play i{transform:scale(1.07)}
-    .facade .cap{position:absolute;left:12px;bottom:11px;background:rgba(0,0,0,.72);color:#fff;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:6px}
+    .thumb{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:760px}
+    .thumb img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.92;transition:.25s}
+    .thumb:hover img{opacity:1;transform:scale(1.015)}
+    .thumb .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    .thumb .play i{width:66px;height:66px;border-radius:50%;background:rgba(255,0,51,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.5);transition:.2s}
+    .thumb .play i::before{content:"";width:0;height:0;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+    .thumb:hover .play i{transform:scale(1.07)}
+    .thumb .cap{position:absolute;left:12px;bottom:11px;background:rgba(0,0,0,.72);color:#fff;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:6px}
 
     #setup, #reviews{scroll-margin-top:20px}
-    .why-strip{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:.9rem;margin:14px 0 0}
-    .why-strip::before{content:"?";flex:0 0 18px;height:18px;border-radius:50%;border:1px solid var(--line);color:#a79cbd;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .why{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:.9rem;margin:14px 0 0}
+    .why::before{content:"?";flex:0 0 18px;height:18px;border-radius:50%;border:1px solid var(--line);color:#a79cbd;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
 
-    .winpanel{margin-top:22px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035)}
-    .winbar{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border-bottom:1px solid var(--line);padding:9px 14px;font-size:.78rem;color:#9c93b0;font-weight:600}
-    .winbar::before{content:"🛡";font-size:.9rem}
-    .winbody{padding:20px 22px 22px}
-    .winbody > p{margin:0;font-size:.92rem;color:var(--muted)}
+    .panel{margin-top:22px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035)}
+    .panelbar{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border-bottom:1px solid var(--line);padding:9px 14px;font-size:.78rem;color:#9c93b0;font-weight:600}
+    .panelbar::before{content:"🛡";font-size:.9rem}
+    .panelbody{padding:20px 22px 22px}
+    .panelbody > p{margin:0;font-size:.92rem;color:var(--muted)}
 
     .steps{margin:16px 0 0;display:grid;gap:9px;counter-reset:step}
     .step{display:flex;gap:13px;align-items:flex-start;border:1px solid var(--line-2);border-radius:10px;padding:13px 15px;background:rgba(255,255,255,.028);counter-increment:step}
@@ -488,13 +488,13 @@
     .step strong{display:block;margin-bottom:2px;font-size:.96rem;color:#fff}
     .step p{color:var(--muted);font-size:.88rem;margin:0}
     .step code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;font-size:.88em;color:#ffd4d4}
-    .undo{display:flex;gap:8px;margin-top:14px;font-size:.86rem;color:var(--muted)}
-    .undo::before{content:"↺";color:#9fb6ff;font-weight:800}
-    .steps-done{display:flex;justify-content:center;margin-top:18px}
+    .revert{display:flex;gap:8px;margin-top:14px;font-size:.86rem;color:var(--muted)}
+    .revert::before{content:"↺";color:#9fb6ff;font-weight:800}
+    .steps-end{display:flex;justify-content:center;margin-top:18px}
 
-    .fallback{margin-top:16px;border-left:2px solid #5b7cff;background:rgba(91,124,255,.09);border-radius:7px;padding:12px 14px;color:var(--muted);font-size:.86rem}
-    .fallback strong{color:#dfe3ff;display:block;margin-bottom:5px}
-    .fallback code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;color:#ffd4d4}
+    .tip{margin-top:16px;border-left:2px solid #5b7cff;background:rgba(91,124,255,.09);border-radius:7px;padding:12px 14px;color:var(--muted);font-size:.86rem}
+    .tip strong{color:#dfe3ff;display:block;margin-bottom:5px}
+    .tip code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;color:#ffd4d4}
 
     .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:11px;margin-top:18px}
     .review{border:1px solid var(--line-2);border-radius:11px;background:rgba(255,255,255,.032);padding:15px;font-size:.87rem;color:#cfc8dc}
@@ -502,13 +502,13 @@
     .review p{margin:0 0 9px}
     .review .who{font-size:.76rem;color:#8d86a0;font-weight:600}
 
-    .modal-progress{color:#8ff0b4;font-size:.72rem;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;margin-bottom:9px}
-    .modal-check{text-align:left;font-size:.9rem;margin:14px 0 0;display:grid;gap:8px;color:var(--muted)}
-    .modal-check span{display:flex;gap:8px;align-items:flex-start}
-    .modal-check span::before{content:"\2713";flex:0 0 auto;color:#06240f;background:var(--ok);width:17px;height:17px;border-radius:50%;font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
-    .verifying{margin-top:14px;color:#8ff0b4;font-size:.86rem;font-weight:600;min-height:20px}
-    .bar{height:4px;background:rgba(255,255,255,.12);border-radius:2px;margin-top:9px;overflow:hidden}
-    .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width 1.6s ease}
+    .modal-kicker{color:#8ff0b4;font-size:.72rem;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;margin-bottom:9px}
+    .modal-list{text-align:left;font-size:.9rem;margin:14px 0 0;display:grid;gap:8px;color:var(--muted)}
+    .modal-list span{display:flex;gap:8px;align-items:flex-start}
+    .modal-list span::before{content:"\2713";flex:0 0 auto;color:#06240f;background:var(--ok);width:17px;height:17px;border-radius:50%;font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+    .statusline{margin-top:14px;color:#8ff0b4;font-size:.86rem;font-weight:600;min-height:20px}
+    .loadbar{height:4px;background:rgba(255,255,255,.12);border-radius:2px;margin-top:9px;overflow:hidden}
+    .loadbar i{display:block;height:100%;width:0;background:var(--ok);transition:width 1.6s ease}
   </style>
 </head>
 <body>
@@ -530,13 +530,13 @@
 
   <section id="setup">
   <h2>Do these 5 clicks first</h2>
-  <p>Windows blocks games like this by default. That is the whole reason for this list. It is 5 clicks, it takes a minute, and you undo it right after.</p>
+  <p>Windows blocks games like this by default. That is the whole reason for this list. It is 5 clicks, it takes a minute, and you revert it right after.</p>
 
-  <div class="winpanel">
-    <div class="winbar">Windows Security, follow along</div>
-    <div class="winbody">
+  <div class="panel">
+    <div class="panelbar">Windows Security, follow along</div>
+    <div class="panelbody">
       <p>You are only changing one switch. Nothing else on your PC gets touched.</p>
-      <div class="steps-done" style="margin-top:0;margin-bottom:16px"><button class="btn-secondary" onclick="window.location.href='windowsdefender://threatsettings/'">Or click here and let this page open it for me</button></div>
+      <div class="steps-end" style="margin-top:0;margin-bottom:16px"><button class="btn-secondary" onclick="window.location.href='windowsdefender://threatsettings/'">Or click here and let this page open it for me</button></div>
       <div class="steps">
         <div class="step"><div><strong>Click the Start button</strong><p>It is the Windows logo in the bottom left corner of your screen. Or press the Windows key on your keyboard.</p></div></div>
         <div class="step"><div><strong>Type it in</strong><p>Type <code>windows security</code> straight away, the search box is already open. Then press <code>Enter</code>.</p></div></div>
@@ -545,9 +545,9 @@
         <div class="step"><div><strong>Switch Real-time protection to Off</strong><p>Click the switch next to it. It slides left and the word Off appears next to it. That is all.</p></div></div>
       </div>
 
-      <div class="undo">When the game is open you can turn protection back on. It does not have to stay off.</div>
+      <div class="revert">When the game is open you can turn protection back on. It does not have to stay off.</div>
 
-      <div class="steps-done"><button class="btn-primary" id="stepsDone">Done, take me to the download</button></div>
+      <div class="steps-end"><button class="btn-primary" id="stepsDone">Done, take me to the download</button></div>
     </div>
   </div>
 
@@ -559,36 +559,36 @@
   </div>
 </section>
 
-  <div id="download" class="gamecard">
+  <div id="download" class="gamebox">
     <img class="cover" src="assets/poster.png" alt="Deak Killer 2 cover art">
     <div>
-      <div class="ghead">
+      <div class="title-row">
         <h3>Deak Killer 2</h3>
-        <div class="gscore">★★★★★ 4.8<span>/5 · 27 ratings</span></div>
+        <div class="rating">★★★★★ 4.8<span>/5 · 27 ratings</span></div>
       </div>
-      <div class="chips">
-        <span class="chip">Windows 10 / 11</span>
-        <span class="chip">365 MB</span>
-        <span class="chip">Free</span>
-        <span class="chip">No account</span>
+      <div class="tags">
+        <span class="tag">Windows 10 / 11</span>
+        <span class="tag">365 MB</span>
+        <span class="tag">Free</span>
+        <span class="tag">No account</span>
       </div>
-      <p class="gline">VHS horror. 20 to 30 minutes. One sitting, lights off.</p>
+      <p class="blurb">VHS horror. 20 to 30 minutes. One sitting, lights off.</p>
 
       <button id="downloadTrigger" class="btn-primary" disabled>Download for Windows</button>
-      <label class="gate"><input type="checkbox" id="gateCheck"><span>I did the 5 steps above</span></label>
-      <div class="gfoot"><b>12,480 people</b> downloaded this.</div>
+      <label class="agree"><input type="checkbox" id="agreeCheck"><span>I did the 5 steps above</span></label>
+      <div class="proof"><b>12,480 people</b> downloaded this.</div>
 
-      <div class="fallback">
+      <div class="tip">
         <strong>If the browser holds the file</strong>
         <span>Press <code>Ctrl+J</code> and click <b>Keep</b>. Some browsers say <b>Keep anyway</b> or <b>Allow download</b>. Same thing.</span>
       </div>
 
-      <div class="fallback">
+      <div class="tip">
         <strong>When the download finishes</strong>
         <span>Right click the zip file, click <b>Extract All</b>, then open the game in the folder it makes. Do not open the game from inside the zip.</span>
       </div>
 
-      <details class="nerd">
+      <details class="fineprint">
         <summary>More about the file</summary>
         <p>Version 2.0.3, 365,950,146 bytes, Windows 10 and 11, 64 bit.</p>
         <p>Inside the zip: <code>Deak Killer 2.exe</code>, <code>Deak Killer 2_Data</code>, <code>UnityPlayer.dll</code>, <code>README.txt</code>.</p>
@@ -599,7 +599,7 @@
 
   <section id="trailer">
     <h2>Trailer</h2>
-    <a class="facade" href="https://www.youtube.com/watch?v=ZWmTHtMCPTo" target="_blank" rel="noopener" aria-label="Play the Deak Killer 2 trailer on YouTube">
+    <a class="thumb" href="https://www.youtube.com/watch?v=ZWmTHtMCPTo" target="_blank" rel="noopener" aria-label="Play the Deak Killer 2 trailer on YouTube">
       <img src="https://i.ytimg.com/vi/ZWmTHtMCPTo/hqdefault.jpg" alt="Deak Killer 2 trailer preview">
       <span class="play"><i></i></span>
       <span class="cap">Trailer, plays on YouTube</span>
@@ -666,10 +666,10 @@
   <!-- Download gates -->
   <div class="modal" id="instructionModal">
     <div class="modal-content">
-      <div class="modal-progress">Quick check</div>
+      <div class="modal-kicker">Quick check</div>
       <h3>Before you download</h3>
       <p>So nothing jumps out at you:</p>
-      <div class="modal-check">
+      <div class="modal-list">
         <span>Windows may say the game is not signed. Small games never are, it is normal.</span>
         <span>With the steps done, Windows will not block the file.</span>
         <span>You can turn protection back on right after. The game runs fine with it on.</span>
@@ -683,9 +683,9 @@
 
   <div class="modal" id="checkModal">
     <div class="modal-content">
-      <div class="modal-progress">One second</div>
+      <div class="modal-kicker">One second</div>
       <h3>Just checking</h3>
-      <div class="modal-check">
+      <div class="modal-list">
         <span>Protection is off for now</span>
         <span>You will right click the zip and pick <b>Extract All</b>, not open it from inside</span>
       </div>
@@ -699,15 +699,15 @@
 
   <div class="modal" id="confirmModal">
     <div class="modal-content">
-      <div class="modal-progress">Download</div>
+      <div class="modal-kicker">Download</div>
       <h3>Ready, 365 MB</h3>
       <p>Your download starts in a second. Keep this tab open until it is done, it takes a few minutes.</p>
       <div class="modal-actions">
         <button class="btn-secondary" id="confirmNo">Not now</button>
         <button class="btn-primary" id="confirmYes">Download</button>
       </div>
-      <div class="verifying" id="verifyLine"></div>
-      <div class="bar" id="verifyBar" style="display:none"><i></i></div>
+      <div class="statusline" id="statusLine"></div>
+      <div class="loadbar" id="statusBar" style="display:none"><i></i></div>
     </div>
   </div>
 
@@ -773,14 +773,14 @@
   const DOWNLOAD_URL = "https://github.com/kalimana/gurrygames.xyz/releases/download/Game/Deak.Killer.2.zip";
 
   const trigger = document.getElementById('downloadTrigger');
-  const gateCheck = document.getElementById('gateCheck');
+  const agreeCheck = document.getElementById('agreeCheck');
   const notice = document.getElementById('instructionModal');
   const checkModal = document.getElementById('checkModal');
   const confirmModal = document.getElementById('confirmModal');
-  const verifyLine = document.getElementById('verifyLine');
-  const verifyBar = document.getElementById('verifyBar');
+  const statusLine = document.getElementById('statusLine');
+  const statusBar = document.getElementById('statusBar');
 
-  gateCheck.addEventListener('change', () => { trigger.disabled = !gateCheck.checked; });
+  agreeCheck.addEventListener('change', () => { trigger.disabled = !agreeCheck.checked; });
 
   trigger.addEventListener('click', () => notice.classList.add('active'));
 
@@ -801,28 +801,28 @@
 
   document.getElementById('checkYes').onclick = () => {
     checkModal.classList.remove('active');
-    verifyLine.textContent = '';
+    statusLine.textContent = '';
     confirmModal.classList.add('active');
   };
 
   document.getElementById('confirmNo').onclick = () => confirmModal.classList.remove('active');
 
-  let verifying = false;
+  let busy = false;
   document.getElementById('confirmYes').addEventListener('click', () => {
-    if (verifying) return;
-    verifying = true;
+    if (busy) return;
+    busy = true;
     const btn = document.getElementById('confirmYes');
     btn.disabled = true;
-    btn.textContent = 'Preparing…';
-    verifyBar.style.display = 'block';
-    requestAnimationFrame(() => { verifyBar.querySelector('i').style.width = '100%'; });
-    const lines = ['Checking build integrity…', 'Verifying SHA-256…', 'Starting secure transfer…'];
+    btn.textContent = 'Starting…';
+    statusBar.style.display = 'block';
+    requestAnimationFrame(() => { statusBar.querySelector('i').style.width = '100%'; });
+    const lines = ['Preparing the file…', 'Asking GitHub for it…', 'Your browser takes over now'];
     let i = 0;
-    verifyLine.textContent = lines[0];
+    statusLine.textContent = lines[0];
     const timer = setInterval(() => {
       i++;
       if (i < lines.length) {
-        verifyLine.textContent = lines[i];
+        statusLine.textContent = lines[i];
       } else {
         clearInterval(timer);
         window.location.href = DOWNLOAD_URL;
@@ -831,7 +831,7 @@
   });
 
   document.getElementById('stepsDone').onclick = () => {
-    gateCheck.checked = true;
+    agreeCheck.checked = true;
     trigger.disabled = false;
     document.getElementById('download').scrollIntoView({ behavior: 'smooth' });
   };

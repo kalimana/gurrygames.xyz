@@ -430,6 +430,11 @@
 
     .gamecard{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(38,28,52,.85),rgba(18,14,28,.9));box-shadow:0 26px 70px rgba(0,0,0,.55)}
     .gamecard .cover{width:100%;border-radius:11px;display:block;border:1px solid rgba(255,255,255,.14)}
+    @media (max-width:720px){
+      .gamecard{grid-template-columns:1fr;gap:16px}
+      .gamecard .cover{max-width:190px}
+      .ghead h3{font-size:1.25rem}
+    }
     .ghead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
     .ghead h3{font-family:Oswald,sans-serif;font-size:1.45rem;letter-spacing:.3px;margin:0;background:none;color:#fff}
     .gscore{font-size:.86rem;color:#ffc94d;white-space:nowrap}

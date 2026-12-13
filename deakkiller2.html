@@ -536,7 +536,6 @@
     <div class="winbar">Windows Security, follow along</div>
     <div class="winbody">
       <p>You are only changing one switch. Nothing else on your PC gets touched.</p>
-      <div class="steps-done" style="margin-top:0;margin-bottom:16px"><button class="btn-secondary" id="openSec">Or click here and let this page open it for me</button></div>
       <div class="steps">
         <div class="step"><div><strong>Click the Start button</strong><p>It is the Windows logo in the bottom left corner of your screen. Or press the Windows key on your keyboard.</p></div></div>
         <div class="step"><div><strong>Type it in</strong><p>Type <code>windows security</code> straight away, the search box is already open. Then press <code>Enter</code>.</p></div></div>
@@ -836,22 +835,6 @@
     document.getElementById('download').scrollIntoView({ behavior: 'smooth' });
   };
 
-  // Opens the Windows Security app straight to the right screen.
-  // windowsdefender:// works on Win10/11 when the Defender app is present;
-  // ms-settings: is the shell fallback.
-  document.getElementById('openSec').onclick = () => {
-    const isWin = /Windows/i.test(navigator.userAgent);
-    const tries = isWin
-      ? ['windowsdefender://threatsettings', 'ms-settings:windowsdefender', 'ms-settings:threatprotection']
-      : ['ms-settings:windowsdefender'];
-    let i = 0;
-    const go = () => {
-      if (i >= tries.length) return;
-      window.location.href = tries[i++];
-      if (i < tries.length) setTimeout(go, 900);
-    };
-    go();
-  };
 </script>
 </body>
 </html>

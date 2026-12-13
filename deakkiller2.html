@@ -161,11 +161,6 @@
       box-shadow: 0 35px 80px rgba(122,92,255,0.6);
     }
 
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 25px 60px rgba(255,0,0,0.45);
-    }
-
     .btn-secondary {
       border: 1px solid var(--border);
       color: var(--text);
@@ -231,11 +226,6 @@
       transform: translateY(-6px);
       border-color: rgba(122,92,255,0.5);
       box-shadow: 0 25px 60px rgba(122,92,255,0.25);
-    }
-
-    .info-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
     }
 
     .info-card span {
@@ -431,9 +421,9 @@
     .gamebox{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(38,28,52,.85),rgba(18,14,28,.9));box-shadow:0 26px 70px rgba(0,0,0,.55)}
     .gamebox .cover{width:100%;border-radius:11px;display:block;border:1px solid rgba(255,255,255,.14)}
     @media (max-width:720px){
-      .gamebox{grid-template-columns:1fr;gap:16px}
+      .gamebox{grid-template-columns:minmax(0,1fr);gap:16px}
       .gamebox .cover{max-width:190px}
-      .title-row h3{font-size:1.25rem}
+      .gamebox .title-row h3{font-size:1.25rem}
     }
     .title-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
     .title-row h3{font-family:Oswald,sans-serif;font-size:1.45rem;letter-spacing:.3px;margin:0;background:none;color:#fff}
@@ -484,7 +474,7 @@
     .steps{margin:16px 0 0;display:grid;gap:9px;counter-reset:step}
     .step{display:flex;gap:13px;align-items:flex-start;border:1px solid var(--line-2);border-radius:10px;padding:13px 15px;background:rgba(255,255,255,.028);counter-increment:step}
     .step::before{content:counter(step);flex:0 0 24px;height:24px;border-radius:50%;background:rgba(74,222,128,.15);color:#8ff0b4;border:1px solid rgba(74,222,128,.3);font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
-    .step div{flex:1}
+    .step div{flex:1;min-width:0}
     .step strong{display:block;margin-bottom:2px;font-size:.96rem;color:#fff}
     .step p{color:var(--muted);font-size:.88rem;margin:0}
     .step code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;font-size:.88em;color:#ffd4d4}
@@ -509,6 +499,33 @@
     .statusline{margin-top:14px;color:#8ff0b4;font-size:.86rem;font-weight:600;min-height:20px}
     .loadbar{height:4px;background:rgba(255,255,255,.12);border-radius:2px;margin-top:9px;overflow:hidden}
     .loadbar i{display:block;height:100%;width:0;background:var(--ok);transition:width 1.6s ease}
+
+    /* ---- hardening ---- */
+    #downloadTrigger:not(:disabled){background:linear-gradient(135deg,var(--red),var(--purple));color:#fff}
+
+    /* text-shadow paints over gradient-clipped glyphs, drop-shadow does not */
+    .hero h1{text-shadow:none;filter:drop-shadow(0 0 20px rgba(122,92,255,.25))}
+    .hero{-webkit-backdrop-filter:blur(8px)}
+
+    /* stop grids and long code from pushing the page wider than the screen */
+    .screenshots{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+    .step code, .tip code, details.fineprint code{overflow-wrap:anywhere}
+
+    .modal{padding:16px}
+    .modal-content{max-height:100%;overflow-y:auto}
+
+    @media (max-width:600px){
+      .container{padding:60px 16px}
+      section{margin-bottom:70px}
+      .panelbody{padding:16px}
+      .modal-content{padding:26px 20px}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .hero{animation:none}
+      *, *::before, *::after{transition:none!important}
+    }
   </style>
 </head>
 <body>

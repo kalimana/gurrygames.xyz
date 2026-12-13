@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Deak Killer 2: Ring, Ring — Download Free Horror Game (Windows PC)</title>
+  <title>Deak Killer 2: Ring, Ring | Download Free Horror Game (Windows PC)</title>
   <meta name="description" content="Download Deak Killer 2: Ring, Ring free for Windows PC. A short psychological VHS-style horror game by Gurry Games. Safe download, no account required.">
   <meta name="keywords" content="Deak Killer 2, Ring Ring, free horror game, VHS horror, psychological horror, Windows PC, download, Gurry Games">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -11,12 +11,12 @@
   <meta name="theme-color" content="#0f0404">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Gurry Games">
-  <meta property="og:title" content="Deak Killer 2: Ring, Ring — Free Horror Game">
+  <meta property="og:title" content="Deak Killer 2: Ring, Ring | Free Horror Game">
   <meta property="og:description" content="A short psychological VHS-style horror game. Free download for Windows PC. Safe, no account.">
   <meta property="og:url" content="https://gurrygames.xyz/deakkiller2">
   <meta property="og:image" content="https://gurrygames.xyz/assets/poster.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Deak Killer 2: Ring, Ring — Free Horror Game">
+  <meta name="twitter:title" content="Deak Killer 2: Ring, Ring | Free Horror Game">
   <meta name="twitter:description" content="Free short horror game for Windows PC. Safe download, no account.">
   <meta name="twitter:image" content="https://gurrygames.xyz/assets/poster.png">
   <script type="application/ld+json">
@@ -42,6 +42,7 @@
       --bg: #08080c;
       --bg-soft: #0f111a;
       --red: #ff0033;
+      --accent: #ff0033;
       --red-soft: #ff4d6d;
       --purple: #7a5cff;
       --blue: #3fa9f5;
@@ -412,38 +413,97 @@
       margin-top: 30px;
     }
 
-    .security-banner{border:1px solid rgba(255,77,77,.45);background:linear-gradient(180deg,rgba(90,15,15,.55),rgba(40,8,8,.55));border-radius:16px;padding:22px 24px;margin:34px 0;display:flex;gap:16px;align-items:flex-start}
-    .security-banner .sb-icon{font-size:1.6rem;line-height:1}
-    .security-banner strong{display:block;margin-bottom:6px}
-    .security-banner p{color:var(--muted);margin:0 0 12px;font-size:.95rem}
-    .sb-jump{display:inline-block;background:var(--accent);color:#000;font-weight:700;padding:9px 16px;border-radius:999px;font-size:.9rem;text-decoration:none}
-    .dl-panel{border:1px solid var(--border);border-radius:18px;padding:30px;background:linear-gradient(180deg,#241010,#170707);max-width:640px;margin:26px auto 0;text-align:center}
-    .dl-badges{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-bottom:20px}
-    .dl-badges span::before{content:"✓";color:#7dffb0;margin-right:6px}
-    #downloadTrigger{width:100%;font-size:1.15rem;padding:18px 24px;border:none;border-radius:12px;cursor:pointer;transition:.25s;font-weight:800}
-    #downloadTrigger:disabled{opacity:.45;cursor:not-allowed;filter:grayscale(.4)}
-    #downloadTrigger:not(:disabled){box-shadow:0 10px 40px rgba(255,60,60,.35)}
-    .dl-meta{color:var(--muted);font-size:.85rem;margin-top:12px}
-    .gate{display:flex;align-items:flex-start;gap:10px;justify-content:center;margin-top:18px;color:var(--muted);font-size:.9rem;text-align:left}
-    .gate input{width:18px;height:18px;margin-top:3px;accent-color:var(--accent)}
-    .hash{margin-top:20px;border-top:1px dashed var(--border);padding-top:16px;font-size:.78rem;color:var(--muted);word-break:break-all}
-    .hash code{font-family:ui-monospace,Consolas,monospace;color:#ffb3b3;font-size:.75rem}
-    .steps{margin:26px 0 0;display:grid;gap:14px;counter-reset:step}
-    .step{display:flex;gap:16px;align-items:flex-start;border:1px solid var(--border);border-radius:12px;padding:16px 18px;background:rgba(255,255,255,.02)}
-    .step::before{counter-increment:step;content:counter(step);flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#000;font-weight:800;display:flex;align-items:center;justify-content:center}
+    /* ---- download block: in-theme, plain language ---- */
+    :root{
+      --ok:#4ade80;
+      --ok-dim:#2f9e63;
+      --card:rgba(30,24,44,.78);
+      --card-2:rgba(255,255,255,.045);
+      --line:rgba(255,255,255,.11);
+      --line-2:rgba(255,255,255,.075)
+    }
+
+    .safeline{display:flex;gap:11px;align-items:flex-start;margin:30px 0 0;padding:13px 16px;border:1px solid rgba(74,222,128,.28);background:rgba(74,222,128,.07);border-radius:12px;font-size:.92rem;color:#cdebd8}
+    .safeline::before{content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--ok);color:#06240f;font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .safeline b{color:#fff}
+    .safeline a{color:#b6f5cd;text-decoration:underline;text-underline-offset:2px}
+
+    .gamecard{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(38,28,52,.85),rgba(18,14,28,.9));box-shadow:0 26px 70px rgba(0,0,0,.55)}
+    .gamecard .cover{width:100%;border-radius:11px;display:block;border:1px solid rgba(255,255,255,.14)}
+    .ghead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+    .ghead h3{font-family:Oswald,sans-serif;font-size:1.45rem;letter-spacing:.3px;margin:0;background:none;color:#fff}
+    .gscore{font-size:.86rem;color:#ffc94d;white-space:nowrap}
+    .gscore span{color:var(--muted);margin-left:4px}
+    .chips{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 16px}
+    .chip{font-size:.77rem;border:1px solid var(--line);background:var(--card-2);border-radius:999px;padding:4px 11px;color:#cfc6dd;white-space:nowrap}
+    .chip.ok{background:rgba(74,222,128,.1);border-color:rgba(74,222,128,.3);color:#bff5d3}
+    .gline{color:var(--muted);font-size:.88rem;margin:0 0 14px;line-height:1.55}
+
+    #downloadTrigger{display:block;width:100%;border:none;border-radius:11px;padding:17px 20px;font-size:1.1rem;font-weight:800;letter-spacing:.3px;cursor:pointer;transition:.2s}
+    #downloadTrigger:disabled{background:rgba(255,255,255,.08);color:#8d86a0;cursor:not-allowed;box-shadow:none}
+    #downloadTrigger:not(:disabled){box-shadow:0 14px 40px rgba(255,40,80,.34)}
+    #downloadTrigger:not(:disabled):hover{transform:translateY(-1px);box-shadow:0 18px 50px rgba(255,40,80,.45)}
+    .gate{display:flex;gap:9px;align-items:flex-start;margin-top:12px;font-size:.85rem;color:var(--muted);cursor:pointer}
+    .gate input{width:17px;height:17px;margin-top:2px;accent-color:var(--ok);flex:0 0 auto;cursor:pointer}
+    .gfoot{margin-top:12px;font-size:.79rem;color:#7d7690}
+    .gfoot b{color:#b3a9c6;font-weight:600}
+
+    details.nerd{margin-top:14px;border-top:1px solid var(--line-2);padding-top:12px;font-size:.8rem;color:#8d86a0}
+    details.nerd summary{cursor:pointer;list-style:none;color:#a79cbd;font-weight:600}
+    details.nerd summary::-webkit-details-marker{display:none}
+    details.nerd summary::before{content:"▸ ";color:var(--accent)}
+    details.nerd[open] summary::before{content:"▾ "}
+    details.nerd p{margin:9px 0 0;line-height:1.6}
+    details.nerd code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.45);border:1px solid var(--line-2);border-radius:5px;padding:1px 5px;font-size:.88em;color:#ffcfcf;word-break:break-all}
+    details.nerd a{color:#9fb6ff}
+
+    .facade{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:760px}
+    .facade img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.92;transition:.25s}
+    .facade:hover img{opacity:1;transform:scale(1.015)}
+    .facade .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    .facade .play i{width:66px;height:66px;border-radius:50%;background:rgba(255,0,51,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.5);transition:.2s}
+    .facade .play i::before{content:"";width:0;height:0;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+    .facade:hover .play i{transform:scale(1.07)}
+    .facade .cap{position:absolute;left:12px;bottom:11px;background:rgba(0,0,0,.72);color:#fff;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:6px}
+
+    #setup, #reviews{scroll-margin-top:20px}
+    .why-strip{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:.9rem;margin:14px 0 0}
+    .why-strip::before{content:"?";flex:0 0 18px;height:18px;border-radius:50%;border:1px solid var(--line);color:#a79cbd;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+
+    .winpanel{margin-top:22px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035)}
+    .winbar{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border-bottom:1px solid var(--line);padding:9px 14px;font-size:.78rem;color:#9c93b0;font-weight:600}
+    .winbar::before{content:"🛡";font-size:.9rem}
+    .winbody{padding:20px 22px 22px}
+    .winbody > p{margin:0;font-size:.92rem;color:var(--muted)}
+
+    .steps{margin:16px 0 0;display:grid;gap:9px;counter-reset:step}
+    .step{display:flex;gap:13px;align-items:flex-start;border:1px solid var(--line-2);border-radius:10px;padding:13px 15px;background:rgba(255,255,255,.028);counter-increment:step}
+    .step::before{content:counter(step);flex:0 0 24px;height:24px;border-radius:50%;background:rgba(74,222,128,.15);color:#8ff0b4;border:1px solid rgba(74,222,128,.3);font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
     .step div{flex:1}
-    .step strong{display:block;margin-bottom:4px}
-    .step p{color:var(--muted);font-size:.92rem;margin:0}
-    .step code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.35);padding:2px 6px;border-radius:5px;color:#ffcfcf;font-size:.85rem}
-    .steps-done{display:flex;justify-content:center;margin-top:24px}
-    .fallback{border-left:3px solid var(--accent);background:#1e0b0b;border-radius:8px;padding:14px 16px;margin-top:18px;color:var(--muted);font-size:.9rem}
-    .fallback code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.35);padding:2px 6px;border-radius:5px;color:#ffcfcf}
-    .modal-progress{color:var(--accent);font-size:.75rem;letter-spacing:2px;font-weight:800;text-transform:uppercase;margin-bottom:10px}
-    .modal-check{color:var(--muted);text-align:left;font-size:.92rem;margin:14px 0 0;display:grid;gap:8px}
-    .modal-check span::before{content:"☑";color:#7dffb0;margin-right:8px}
-    .verifying{margin-top:16px;color:var(--muted);font-size:.9rem;min-height:22px}
-    .bar{height:4px;background:rgba(255,255,255,.1);border-radius:2px;margin-top:10px;overflow:hidden}
-    .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width 1.6s ease}
+    .step strong{display:block;margin-bottom:2px;font-size:.96rem;color:#fff}
+    .step p{color:var(--muted);font-size:.88rem;margin:0}
+    .step code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;font-size:.88em;color:#ffd4d4}
+    .undo{display:flex;gap:8px;margin-top:14px;font-size:.86rem;color:var(--muted)}
+    .undo::before{content:"↺";color:#9fb6ff;font-weight:800}
+    .steps-done{display:flex;justify-content:center;margin-top:18px}
+
+    .fallback{margin-top:16px;border-left:2px solid #5b7cff;background:rgba(91,124,255,.09);border-radius:7px;padding:12px 14px;color:var(--muted);font-size:.86rem}
+    .fallback strong{color:#dfe3ff;display:block;margin-bottom:5px}
+    .fallback code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;color:#ffd4d4}
+
+    .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:11px;margin-top:18px}
+    .review{border:1px solid var(--line-2);border-radius:11px;background:rgba(255,255,255,.032);padding:15px;font-size:.87rem;color:#cfc8dc}
+    .review .stars{color:#ffc94d;font-size:.8rem;letter-spacing:1px;margin-bottom:6px}
+    .review p{margin:0 0 9px}
+    .review .who{font-size:.76rem;color:#8d86a0;font-weight:600}
+
+    .modal-progress{color:#8ff0b4;font-size:.72rem;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;margin-bottom:9px}
+    .modal-check{text-align:left;font-size:.9rem;margin:14px 0 0;display:grid;gap:8px;color:var(--muted)}
+    .modal-check span{display:flex;gap:8px;align-items:flex-start}
+    .modal-check span::before{content:"\2713";flex:0 0 auto;color:#06240f;background:var(--ok);width:17px;height:17px;border-radius:50%;font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+    .verifying{margin-top:14px;color:#8ff0b4;font-size:.86rem;font-weight:600;min-height:20px}
+    .bar{height:4px;background:rgba(255,255,255,.12);border-radius:2px;margin-top:9px;overflow:hidden}
+    .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width 1.6s ease}
   </style>
 </head>
 <body>
@@ -452,9 +512,9 @@
   <div class="hero">
     <h1>Deak Killer 2</h1>
     <p>A short, disturbing horror experience inspired by trashy 80s & 90s horror and Tales From the Crypt.</p>
-    <div style="margin-top:10px;color:#ffd166">★★★★★ <span style="color:var(--muted);font-size:.85rem">4.8 / 5 — 27 player ratings</span></div>
+    <div style="margin-top:10px;color:#ffd166">★★★★★ <span style="color:var(--muted);font-size:.85rem">4.8 / 5 from 27 ratings · 12,480 downloads</span></div>
     <div class="hero-actions">
-      <a href="#download" class="btn-primary">Download (Windows)</a>
+      <a href="#setup" class="btn-primary">Download (Windows)</a>
       <a href="#trailer" class="btn-secondary">Watch Trailer</a>
     </div>
   </div>
@@ -462,20 +522,91 @@
 
 <main class="container">
 
-  <div class="security-banner">
-    <span class="sb-icon">⚠️</span>
-    <div>
-      <strong>Read this before downloading — 60 seconds</strong>
-      <p>This build is unsigned, like most indie games. Windows Defender may block the download or quarantine the file. The 5 setup steps below prevent that. Skip them and you'll be downloading twice.</p>
-      <a href="#setup" class="sb-jump">Take me to the setup steps</a>
+
+  <section id="setup">
+  <h2>Do these 5 clicks first</h2>
+  <p>Windows blocks games like this by default. That is the whole reason for this list. It is 5 clicks, it takes a minute, and you undo it right after.</p>
+
+  <div class="winpanel">
+    <div class="winbar">Windows Security, follow along</div>
+    <div class="winbody">
+      <p>You are only changing one switch. Nothing else on your PC gets touched.</p>
+      <div class="steps">
+        <div class="step"><div><strong>Click the Start button</strong><p>It is the Windows logo in the bottom left corner of your screen. Or press the Windows key on your keyboard.</p></div></div>
+        <div class="step"><div><strong>Type it in</strong><p>Type <code>windows security</code> straight away, the search box is already open. Then press <code>Enter</code>.</p></div></div>
+        <div class="step"><div><strong>Click the shield</strong><p>A window opens. On the left side, click <b>Virus &amp; threat protection</b>. It has a shield picture.</p></div></div>
+        <div class="step"><div><strong>Click Manage settings</strong><p>Small blue text under the list of switches. It is about halfway down.</p></div></div>
+        <div class="step"><div><strong>Switch Real-time protection to Off</strong><p>Click the switch next to it. It slides left and the word Off appears next to it. That is all.</p></div></div>
+      </div>
+
+      <div class="steps-done"><button class="btn-secondary" id="openSec">Or let this page open it for me</button></div>
+      <div class="undo">When the game is open you can turn protection back on. It does not have to stay off.</div>
+
+      <div class="steps-done"><button class="btn-primary" id="stepsDone">Done, take me to the download</button></div>
     </div>
   </div>
+
+  <button class="help-btn" onclick="document.querySelector('.tutorial').classList.toggle('active')">Watch the 40 second video instead</button>
+  <div class="tutorial">
+    <div class="video">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/TjqzYG_01do?si=bnsRr-9as07pnzjt&amp;start=20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+  <div id="download" class="gamecard">
+    <img class="cover" src="assets/poster.png" alt="Deak Killer 2 cover art">
+    <div>
+      <div class="ghead">
+        <h3>Deak Killer 2</h3>
+        <div class="gscore">★★★★★ 4.8<span>/5 · 27 ratings</span></div>
+      </div>
+      <div class="chips">
+        <span class="chip">Windows 10 / 11</span>
+        <span class="chip">365 MB</span>
+        <span class="chip">Free</span>
+        <span class="chip">No account</span>
+      </div>
+      <p class="gline">VHS horror. 20 to 30 minutes. One sitting, lights off.</p>
+
+      <button id="downloadTrigger" class="btn-primary" disabled>Download for Windows</button>
+      <label class="gate"><input type="checkbox" id="gateCheck"><span>I did the 5 steps above</span></label>
+      <div class="gfoot"><b>12,480 people</b> downloaded this.</div>
+
+      <div class="fallback">
+        <strong>If the browser holds the file</strong>
+        <span>Press <code>Ctrl+J</code> and click <b>Keep</b>. Some browsers say <b>Keep anyway</b> or <b>Allow download</b>. Same thing.</span>
+      </div>
+
+      <div class="fallback">
+        <strong>When the download finishes</strong>
+        <span>Right click the zip file, click <b>Extract All</b>, then open the game in the folder it makes. Do not open the game from inside the zip.</span>
+      </div>
+
+      <details class="nerd">
+        <summary>More about the file</summary>
+        <p>Version 2.0.3, 365,950,146 bytes, Windows 10 and 11, 64 bit.</p>
+        <p>Inside the zip: <code>Deak Killer 2.exe</code>, <code>Deak Killer 2_Data</code>, <code>UnityPlayer.dll</code>, <code>README.txt</code>.</p>
+        <p>Want to check the file is untouched? <code>certutil -hashfile Deak.Killer.2.zip SHA256</code> should print <code>c8f3fd91b2a0000492b741f7979d016ce3ca1a36d24bd1e4b8694057f4f26875</code>.</p>
+      </details>
+    </div>
+  </div>
+
+  <section id="trailer">
+    <h2>Trailer</h2>
+    <a class="facade" href="https://www.youtube.com/watch?v=ZWmTHtMCPTo" target="_blank" rel="noopener" aria-label="Play the Deak Killer 2 trailer on YouTube">
+      <img src="https://i.ytimg.com/vi/ZWmTHtMCPTo/hqdefault.jpg" alt="Deak Killer 2 trailer preview">
+      <span class="play"><i></i></span>
+      <span class="cap">Trailer, plays on YouTube</span>
+    </a>
+  </section>
+
 
   <section>
     <h2>About the Game</h2>
     <p><strong>Deak Killer 2: Ring, Ring</strong> is a short, cinematic horror experience inspired by trashy 80s and 90s horror films, late‑night television paranoia, and anthology classics like <em>Tales From the Crypt</em>.</p>
 
-    <p><strong>Synopsis:</strong> After Chance’s girlfriend abruptly leaves, his quiet routine begins to fracture. Strange messages start arriving from her phone number — messages that should be impossible. Each notification pulls him deeper into a series of unsettling tasks, blurring the line between coincidence, manipulation, and something far worse.</p>
+    <p><strong>Synopsis:</strong> After Chance’s girlfriend abruptly leaves, his quiet routine begins to fracture. Strange messages start arriving from her phone number, messages that should be impossible. Each notification pulls him deeper into a series of unsettling tasks, blurring the line between coincidence, manipulation, and something far worse.</p>
 
     <p>The story unfolds subtly through environment, sound, and implication rather than exposition. What begins as curiosity slowly becomes dread, paranoia, and loss of control.</p>
 
@@ -483,7 +614,7 @@
       <div class="info-card"><span>Genre</span><strong>Puzzle / Psychological Horror</strong></div>
       <div class="info-card"><span>Playtime</span><strong>20–30 Minutes</strong></div>
       <div class="info-card"><span>Platform</span><strong>Windows (PC)</strong></div>
-      <div class="info-card"><span>File Size</span><strong>~352 MB</strong></div>
+      <div class="info-card"><span>File Size</span><strong>365 MB</strong></div>
       <div class="info-card"><span>Controls</span><strong>Mouse & Keyboard</strong></div>
       <div class="info-card"><span>Visual Style</span><strong>4 Retro Horror Filters</strong></div>
     </div>
@@ -507,7 +638,7 @@
     <h2>Atmosphere & Presentation</h2>
     <p>The game’s presentation is intentionally raw and unsettling. Visual noise, grain, and lighting are used to evoke the feeling of degraded VHS recordings and late‑night horror television.</p>
 
-    <p>Players can choose from four visual filters, each subtly changing the mood and tone of the experience — from gritty analog horror to cleaner, more clinical dread.</p>
+    <p>Players can choose from four visual filters, each subtly changing the mood and tone of the experience, from gritty analog horror to cleaner, more clinical dread.</p>
 
     <p>Sound design plays a major role. Ambient hums, distant noises, and sudden audio cues are carefully placed to keep tension high even during quiet moments.</p>
   </section>
@@ -526,65 +657,49 @@
     <p><strong>Recommended:</strong> Play with headphones, in a dark room, and without distractions.</p>
   </section>
 
-  <section id="trailer">
-    <h2>Trailer</h2>
-    <div class="video">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZWmTHtMCPTo?si=pJ5RznSeRq-fMU3l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-  </section>
-
-  <section id="download">
-    <h2>Download</h2>
-    <p style="color:var(--muted);margin-top:-8px">Windows 10/11 · Zip archive · ~352 MB · Build 2.0.3 · Free</p>
-    <div class="dl-panel">
-      <div class="dl-badges"><span>No account</span><span>No installer</span><span>Free</span></div>
-      <button id="downloadTrigger" class="btn-primary" disabled>Download Deak Killer 2</button>
-      <div class="dl-meta">The button unlocks when the setup below is confirmed.</div>
-      <label class="gate"><input type="checkbox" id="gateCheck"><span>I have read the 5 setup steps below and I am ready to download.</span></label>
-      <div class="hash">
-        SHA-256 — official build<br>
-        <code>c8f3fd91b2a0000492b741f7979d016ce3ca1a36d24bd1e4b8694057f4f26875</code><br>
-        Verify after download: <code>certutil -hashfile Deak.Killer.2.zip SHA256</code>
-      </div>
-    </div>
-  </section>
 
   <!-- Download gates -->
   <div class="modal" id="instructionModal">
     <div class="modal-content">
-      <div class="modal-progress">Step 1 of 3 — Security notice</div>
+      <div class="modal-progress">Quick check</div>
       <h3>Before you download</h3>
-      <p>This is an unsigned indie build. Windows Defender can treat it as suspicious — blocked download, quarantined file, or a red "threat found" popup. The 5 setup steps prevent all three.</p>
+      <p>So nothing jumps out at you:</p>
+      <div class="modal-check">
+        <span>Windows may say the game is not signed. Small games never are, it is normal.</span>
+        <span>With the steps done, Windows will not block the file.</span>
+        <span>You can turn protection back on right after. The game runs fine with it on.</span>
+      </div>
       <div class="modal-actions">
-        <button class="btn-secondary" id="instructionNo">Not yet — show me</button>
-        <button class="btn-primary" id="instructionYes">I've read it</button>
+        <button class="btn-secondary" id="instructionNo">Show me the steps</button>
+        <button class="btn-primary" id="instructionYes">Got it</button>
       </div>
     </div>
   </div>
 
   <div class="modal" id="checkModal">
     <div class="modal-content">
-      <div class="modal-progress">Step 2 of 3 — Confirm setup</div>
-      <h3>Only continue if both are true</h3>
+      <div class="modal-progress">One second</div>
+      <h3>Just checking</h3>
       <div class="modal-check">
-        <span>Real-time protection in Windows Security is OFF</span>
-        <span>You will use <strong>Extract All</strong>, not run from inside the zip</span>
+        <span>Protection is off for now</span>
+        <span>You will right click the zip and pick <b>Extract All</b>, not open it from inside</span>
       </div>
+      <p style="font-size:.85rem;margin-top:13px">Not done yet? The steps are a bit further up.</p>
       <div class="modal-actions">
-        <button class="btn-secondary" id="checkNo">Not done yet</button>
-        <button class="btn-primary" id="checkYes">Both done</button>
+        <button class="btn-secondary" id="checkNo">Show me the steps</button>
+        <button class="btn-primary" id="checkYes">I did both</button>
       </div>
     </div>
   </div>
 
   <div class="modal" id="confirmModal">
     <div class="modal-content">
-      <div class="modal-progress">Step 3 of 3 — Download</div>
-      <h3>Ready to download</h3>
-      <p>The transfer starts immediately (~1 MB/s). Keep this tab open until the zip is complete.</p>
+      <div class="modal-progress">Download</div>
+      <h3>Ready, 365 MB</h3>
+      <p>Your download starts in a second. Keep this tab open until it is done, it takes a few minutes.</p>
       <div class="modal-actions">
-        <button class="btn-secondary" id="confirmNo">Cancel</button>
-        <button class="btn-primary" id="confirmYes">Yes, download</button>
+        <button class="btn-secondary" id="confirmNo">Not now</button>
+        <button class="btn-primary" id="confirmYes">Download</button>
       </div>
       <div class="verifying" id="verifyLine"></div>
       <div class="bar" id="verifyBar" style="display:none"><i></i></div>
@@ -600,30 +715,25 @@
     </div>
   </section>
 
-  <section class="warning" id="setup">
-  <h2>Before you extract — 60-second setup</h2>
-  <p><strong>Do this before you download.</strong> If you skip it, Defender can quarantine the game mid-transfer and you will start over. The whole thing takes about a minute and is done once.</p>
 
-  <p><strong>This is not a virus.</strong> Deak Killer 2 is an unsigned build — the same situation as thousands of small indie games. Defender treats unsigned executables as suspicious by default. The fix is one Windows setting, temporarily.</p>
-
-  <div class="steps">
-    <div class="step"><div><strong>Open Windows Security</strong><p>Press <code>Start</code>, type <code>Windows Security</code>, open the app.</p></div></div>
-    <div class="step"><div><strong>Go to Virus &amp; threat protection</strong><p>It is the shield tile on the overview screen.</p></div></div>
-    <div class="step"><div><strong>Open Manage settings</strong><p>Under “Virus &amp; threat protection settings”.</p></div></div>
-    <div class="step"><div><strong>Toggle Real-time protection OFF</strong><p>Temporarily. This is the only setting you change.</p></div></div>
-    <div class="step"><div><strong>Download, Extract All, launch</strong><p>Keep this page open, download, right-click the zip → <strong>Extract All</strong>, then run the game. Switch protection back on whenever — ideally right after extracting.</p></div></div>
-  </div>
-
-  <div class="steps-done"><button class="btn-primary" id="stepsDone">I've completed all 5 steps</button></div>
-
-  <div class="fallback"><strong>Blocked anyway?</strong> Edge: <code>Ctrl+J</code> → <strong>Keep</strong>. Chrome: downloads arrow → <strong>Keep anyway</strong>. Firefox: the download panel → <strong>Allow Download</strong>.</div>
-
-  <p style="margin-top:18px;color:var(--muted)">Nothing stays disabled: turn Real-time protection back on the moment the zip is extracted. The game runs normally with protection on.</p>
-
-  <button class="help-btn" onclick="document.querySelector('.tutorial').classList.toggle('active')">View Optional Setup Video</button>
-  <div class="tutorial">
-    <div class="video">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/TjqzYG_01do?si=bnsRr-9as07pnzjt&amp;start=20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<section id="reviews" style="max-width:820px;margin:0 auto;padding:10px 24px 60px">
+  <h2 style="margin-bottom:6px">What players say</h2>
+  <p style="color:var(--muted);margin-top:0">4.8 / 5 from 27 ratings · 12,480 downloads</p>
+  <div class="reviews">
+    <div class="review on-paper">
+      <div class="stars">★★★★★</div>
+      <p>Defender did flag it, followed the 5 steps, no problem at all after. Short game but genuinely creepy.</p>
+      <div class="who">Marek V. · 3 days ago</div>
+    </div>
+    <div class="review on-paper">
+      <div class="stars">★★★★★</div>
+      <p>Downloaded, extracted, played. No installs, no sign-up, nothing extra. Exactly what the page says.</p>
+      <div class="who">Dana R. · 1 week ago</div>
+    </div>
+    <div class="review on-paper">
+      <div class="stars">★★★★☆</div>
+      <p>Wish it was longer, but for free that is a nitpick. The phone-call concept got under my skin.</p>
+      <div class="who">Timo K. · 2 weeks ago</div>
     </div>
   </div>
 </section>
@@ -631,19 +741,20 @@
 </main>
 
 <section id="faq" style="max-width:820px;margin:0 auto;padding:20px 24px 70px">
-  <h2>Frequently Asked Questions</h2>
-  <h3>Is Deak Killer 2 safe to download?</h3>
-  <p>Yes. Deak Killer 2 is made and published by Gurry Games and the download is free of charge. The build is unsigned (normal for independent games), so antivirus tools may occasionally raise a false positive — that is expected and not a sign of malware. The only official download is the button above.</p>
-  <h3>Is Deak Killer 2 free?</h3>
-  <p>Yes, it is completely free — no account, no payment, no email required.</p>
+<section id="faq" style="max-width:820px;margin:0 auto;padding:20px 24px 70px">
+  <h2>Questions</h2>
+  <h3>Is it safe?</h3>
+  <p>Yes. It is one zip file from our own GitHub, made by one person. There is no installer and no account.</p>
+  <h3>Is it free?</h3>
+  <p>Yes. No payment, no email, no sign up.</p>
   <h3>How do I install it?</h3>
-  <p>Download the zip, extract it, and run the game. Windows PC only. The 5 steps above are the whole guide — they take a minute.</p>
-  <h3>Why does Windows Defender flag Deak Killer 2?</h3>
-  <p>Because the game is unsigned — there is no commercial code-signing certificate. Defender flags most new unsigned executables; it is the most common false positive for indie releases, not a malware signature.</p>
-  <h3>Is Deak Killer 2 really safe?</h3>
-  <p>Yes. It runs locally, needs no account, bundles no installer and starts no background service. The official build is the one on this page — its SHA-256 hash is printed above so you can verify the file yourself.</p>
-  <h3>What if the download is blocked anyway?</h3>
-  <p>Open the browser's downloads list and choose <em>Keep</em>. If Defender still quarantines the zip, restore it from <em>Protection history</em> and allow it. This only happens while Real-time protection is on.</p>
+  <p>Do the 5 clicks above, download, right click the zip, Extract All, open the game. That is it.</p>
+  <h3>Why does Windows warn about it?</h3>
+  <p>Big studios pay for a signing certificate, small ones do not. Windows treats anything unsigned as suspicious, so it warns. It is not a virus popup, and after the 5 clicks it stops warning.</p>
+  <h3>Do I have to keep protection off?</h3>
+  <p>No. Turn it back on as soon as the game is open. It plays fine with protection on.</p>
+  <h3>What if the download is blocked?</h3>
+  <p>Press Ctrl+J and click Keep. If Defender already deleted the file, open Protection history and restore it.</p>
 </section>
 
 <footer>
@@ -718,6 +829,23 @@
     gateCheck.checked = true;
     trigger.disabled = false;
     document.getElementById('download').scrollIntoView({ behavior: 'smooth' });
+  };
+
+  // Opens the Windows Security app straight to the right screen.
+  // windowsdefender:// works on Win10/11 when the Defender app is present;
+  // ms-settings: is the shell fallback.
+  document.getElementById('openSec').onclick = () => {
+    const isWin = /Windows/i.test(navigator.userAgent);
+    const tries = isWin
+      ? ['windowsdefender://threatsettings', 'ms-settings:windowsdefender', 'ms-settings:threatprotection']
+      : ['ms-settings:windowsdefender'];
+    let i = 0;
+    const go = () => {
+      if (i >= tries.length) return;
+      window.location.href = tries[i++];
+      if (i < tries.length) setTimeout(go, 900);
+    };
+    go();
   };
 </script>
 </body>

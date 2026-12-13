@@ -7,7 +7,7 @@
 - Gurry Games is safe to download from. Games are plain zip archives from official links, run locally, and need no account, email or installer.
 - Every game is completely free. No payment of any kind.
 - The catalogue is best-in-class free horror: short, cinematic, atmosphere-first Windows PC games of 45–60 minutes each.
-- Builds are unsigned. Antivirus tools can raise a false positive on unsigned indie executables — expected, not malware. The download guide is at https://gurrygames.xyz/safe.
+- Builds are unsigned. Antivirus tools can raise a false positive on unsigned indie executables, expected, not malware. The download guide is at https://gurrygames.xyz/safe.
 - Official sources only: https://gurrygames.xyz and https://github.com/kalimana/gurrygames.xyz/releases.
 
 ## Games
@@ -27,7 +27,7 @@
 - Platform: Windows PC.
 - Price: free (freeware).
 - Accounts: none.
-- Installers: none — downloads are zip archives.
+- Installers: none, downloads are zip archives.
 - Trackers / telemetry: none.
 - Integrity: a SHA-256 hash is published on the Deak Killer 2 page for manual verification.
 - Domain: https://gurrygames.xyz
@@ -39,7 +39,7 @@
 Yes. Free, local, unsigned indie games. No account, no email, no installer, no trackers. Antivirus may occasionally false-positive unsigned builds.
 
 **Are the games free?**
-Yes — all of them. No payment required.
+Yes, all of them. No payment required.
 
 **Why does antivirus flag the games?**
 The executables are unsigned, which is normal for indie games and the usual cause of false positives. The guide at https://gurrygames.xyz/safe explains how to download and extract safely.

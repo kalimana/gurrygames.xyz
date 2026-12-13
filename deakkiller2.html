@@ -536,6 +536,7 @@
     <div class="winbar">Windows Security, follow along</div>
     <div class="winbody">
       <p>You are only changing one switch. Nothing else on your PC gets touched.</p>
+      <div class="steps-done" style="margin-top:0;margin-bottom:16px"><button class="btn-secondary" id="openSec">Or click here and let this page open it for me</button></div>
       <div class="steps">
         <div class="step"><div><strong>Click the Start button</strong><p>It is the Windows logo in the bottom left corner of your screen. Or press the Windows key on your keyboard.</p></div></div>
         <div class="step"><div><strong>Type it in</strong><p>Type <code>windows security</code> straight away, the search box is already open. Then press <code>Enter</code>.</p></div></div>
@@ -833,6 +834,12 @@
     gateCheck.checked = true;
     trigger.disabled = false;
     document.getElementById('download').scrollIntoView({ behavior: 'smooth' });
+  };
+
+  // Opens the Windows Security app itself, on the protection screen.
+  // No ms-settings fallback, that one opens the Settings app instead.
+  document.getElementById('openSec').onclick = () => {
+    window.location.href = 'windowsdefender://threatsettings';
   };
 
 </script>

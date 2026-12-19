@@ -44,7 +44,8 @@ The original gradients over hero artwork remain. They improve text readability a
 - Game catalogue: original responsive grid of five cover-art cards, with Project Deak first.
 - Future releases: one matching dark panel with factual status text.
 - Game heroes: existing full-height artwork backgrounds with centered dark title panels.
-- Game sections retain their original order, including Screenshots, Download, then Questions/FAQ.
+- Game sections retain their original order, including Screenshots, Download, then a collapsed FAQ toggle.
+- FAQ sections on the homepage, download guide, and all five game pages use one red button labeled “FAQ” that reveals every question and answer.
 - Mobile: single-column cards, reduced gutters and hero height, full-width download actions where already provided.
 
 ## Components

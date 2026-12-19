@@ -11,6 +11,12 @@ section p a, main > p a, .dl-note a { color: #ff4d5e; text-decoration: underline
 section ul { padding-left: 22px; line-height: 1.8; }
 footer nav a { display: inline; min-height: 32px; }
 .btn-primary, .btn-secondary, .btn { min-height: 48px; }
+.faq-toggle > summary { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 28px; border-radius: 10px; background: #e11d33; color: #fff; font: inherit; font-weight: 700; cursor: pointer; list-style: none; user-select: none; }
+.faq-toggle > summary::-webkit-details-marker { display: none; }
+.faq-toggle > summary:hover { background: #ff4d5e; }
+.faq-toggle[open] > summary { margin-bottom: 24px; }
+.faq-toggle h3 { margin-top: 22px; }
+.faq-toggle h3:first-of-type { margin-top: 0; }
 .screenshots picture { display: block; }
 .screenshots img { display: block; height: auto; }
 @media (max-width: 600px) {

@@ -40,7 +40,7 @@ The original gradients over hero artwork remain. They improve text readability a
 - Homepage content: maximum `1400px`, `80px` vertical section padding, `32px` horizontal gutters.
 - Game-page content: maximum `1200px`, generous section separation, and existing information grids.
 - Homepage header: sticky dark bar with the original logo and wordmark, plus compact public navigation.
-- Homepage hero: existing full-width `king.png` artwork, bottom-left copy, and two actions.
+- Homepage hero: existing full-width `king.png` artwork, bottom-left copy, and one red “Browse releases” action.
 - Game catalogue: original responsive grid of five cover-art cards, with Project Deak first.
 - Future releases: one matching dark panel with factual status text.
 - Game heroes: existing full-height artwork backgrounds with centered dark title panels.

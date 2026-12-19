@@ -30,3 +30,62 @@ footer nav a { display: inline; min-height: 32px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+/* Project Deak comment section, styled after itch.io's comment list. */
+.comments-section { max-width: 760px; margin: 34px auto 0; padding: 0; color: var(--text, #f4eeee); }
+.comments-section h2 { margin: 0 0 6px; color: var(--red-soft, #ff4d5e); line-height: 1.15; }
+.gc-form { margin: 18px 0 8px; padding: 16px; border: 1px solid var(--border, rgba(255,90,100,.18)); border-radius: 14px; background: rgba(255,255,255,.035); }
+.gc-form-label { display: block; margin-bottom: 8px; font-size: .95rem; font-weight: 700; color: var(--text, #f4eeee); }
+.gc-identity { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; color: var(--muted, #bfa9ab); font-size: .82rem; }
+.gc-identity img { display: block; width: 24px; height: 24px; border-radius: 5px; }
+.gc-identity strong { color: var(--text, #f4eeee); font-weight: 600; }
+.gc-textarea { display: block; width: 100%; min-height: 92px; resize: vertical; padding: 11px 12px; border: 1px solid var(--border, rgba(255,90,100,.18)); border-radius: 10px; background: #1b0d10; color: var(--text, #f4eeee); font: inherit; font-size: .95rem; line-height: 1.55; }
+.gc-textarea::placeholder { color: #8f7c7e; opacity: 1; }
+.gc-form-actions { display: flex; justify-content: flex-end; margin-top: 10px; }
+.gc-submit { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; border: 0; border-radius: 10px; background: #e11d33; color: #fff; font: inherit; font-size: .92rem; font-weight: 700; cursor: pointer; transition: background .15s ease; }
+.gc-submit:hover { background: #ff4d5e; }
+.gc-submit-small { min-height: 40px; padding: 8px 16px; }
+.gc-status { max-width: none; min-height: 20px; margin: 8px 0 0; color: var(--red-soft, #ff4d5e); font-size: .84rem; font-weight: 600; }
+.gc-status:empty { min-height: 0; margin: 0; }
+.gc-pager { margin: 12px 0 0; color: var(--muted, #bfa9ab); font-size: .84rem; }
+.gc-list { margin-top: 10px; border-top: 1px solid var(--border, rgba(255,90,100,.18)); }
+.gc-thread { min-width: 0; border-bottom: 1px solid var(--border, rgba(255,90,100,.18)); }
+.gc-replies .gc-thread { border-bottom: 0; }
+.gc-list > .gc-thread:last-child { border-bottom: 0; }
+.gc-comment { display: grid; grid-template-columns: 28px 40px minmax(0, 1fr); gap: 12px; align-items: start; padding: 18px 0 16px; }
+.gc-votes { display: flex; flex-direction: column; align-items: center; gap: 3px; padding-top: 1px; }
+.gc-vote-btn { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 24px; padding: 0; border: 1px solid rgba(255,90,100,.22); border-radius: 6px; background: transparent; color: #9c888a; cursor: pointer; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+.gc-vote-btn:hover { color: #fff; background: rgba(255,90,100,.12); border-color: rgba(255,90,100,.4); }
+.gc-vote-btn.voted { color: #fff; background: #e11d33; border-color: #e11d33; }
+.gc-vote-icon { display: block; fill: currentColor; }
+.gc-avatar { display: block; width: 40px; height: 40px; border: 1px solid var(--border, rgba(255,90,100,.18)); border-radius: 7px; background: #1b2228; }
+.gc-comment-main { min-width: 0; }
+.gc-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 9px; line-height: 1.35; }
+.gc-author { color: var(--text, #f4eeee); font-size: .9rem; font-weight: 700; overflow-wrap: anywhere; }
+.gc-date { color: var(--muted, #bfa9ab); font-size: .78rem; }
+.gc-upvotes { color: #87d38a; font-size: .78rem; }
+.gc-downvotes { color: #ff7b86; font-size: .78rem; }
+.gc-body { margin: 6px 0 0; color: var(--text, #f4eeee); font-size: .95rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.gc-footer { margin-top: 7px; }
+.gc-reply-btn { min-height: 28px; padding: 4px 0; border: 0; background: none; color: var(--muted, #bfa9ab); font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer; }
+.gc-reply-btn:hover { color: #ff4d5e; text-decoration: underline; text-underline-offset: 2px; }
+.gc-replies { margin-left: 52px; }
+.gc-replies .gc-comment { padding-top: 4px; padding-bottom: 12px; }
+.gc-replies .gc-replies { margin-left: 32px; }
+.gc-reply-form { margin-top: 10px; padding: 12px; border: 1px solid var(--border, rgba(255,90,100,.18)); border-radius: 10px; background: rgba(255,255,255,.03); }
+.gc-comment > .gc-reply-form { grid-column: 3; }
+.gc-reply-label { display: block; margin-bottom: 6px; color: var(--text, #f4eeee); font-size: .8rem; font-weight: 700; }
+.gc-reply-form .gc-textarea { min-height: 68px; font-size: .9rem; }
+.gc-reply-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.gc-cancel-btn { min-height: 40px; padding: 8px 14px; border: 1px solid var(--border, rgba(255,90,100,.18)); border-radius: 10px; background: transparent; color: var(--muted, #bfa9ab); font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; }
+.gc-cancel-btn:hover { color: #fff; border-color: rgba(255,90,100,.4); }
+@media (max-width: 600px) {
+  .comments-section { margin-top: 26px; }
+  .gc-form { padding: 14px; }
+  .gc-form-actions .gc-submit { width: 100%; }
+  .gc-comment { grid-template-columns: 28px 36px minmax(0, 1fr); gap: 8px; padding: 16px 0 14px; }
+  .gc-avatar { width: 36px; height: 36px; }
+  .gc-vote-btn { height: 26px; }
+  .gc-replies { margin-left: 20px; }
+  .gc-replies .gc-replies { margin-left: 14px; }
+  .gc-comment > .gc-reply-form { grid-column: 1 / -1; }
+}

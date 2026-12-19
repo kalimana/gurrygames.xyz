@@ -511,6 +511,7 @@
     #setup .setup-video iframe{display:block;width:100%;height:100%;border:0}
     @media (max-width:600px){#setup .panelbody{padding:16px}#setup .panel-actions{grid-template-columns:1fr}}
   </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
@@ -649,7 +650,7 @@
           <button type="button" class="btn-secondary" data-show-video>View optional setup video</button>
         </div>
         <div class="setup-video" hidden>
-          <iframe data-src="https://www.youtube.com/embed/TjqzYG_01do?si=bnsRr-9as07pnzjt&amp;start=20" title="Optional setup video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe data-src="https://www.youtube.com/embed/TjqzYG_01do?si=bnsRr-9as07pnzjt&amp;start=20" title="Optional setup video" tabindex="-1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -695,6 +696,7 @@
     videoBtn.addEventListener('click', function () {
       var show = videoBox.hidden;
       videoBox.hidden = !show;
+      if (frame) frame.tabIndex = show ? 0 : -1;
       if (show && frame && !frame.src) frame.src = frame.getAttribute('data-src');
       videoBtn.textContent = show ? 'Hide optional setup video' : 'View optional setup video';
       if (show) videoBox.scrollIntoView({ block: 'nearest' });
@@ -707,7 +709,7 @@
 
 <footer>
   <nav style="margin-bottom:18px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-    <a href="/">Home</a> · <a href="/stalkermanfromjapan">Stalker Man From Japan</a> · <a href="/darkwebmanfromjapan">Dark Web Man From Japan</a> · <a href="/ubermanfromjapan">Uber Man From Japan</a> · <a href="/deakkiller2">Deak Killer 2</a> · <a href="/projectdeak">Project Deak</a> · <a href="/safe">Download guide</a>
+    <a href="/">Home</a> · <a href="/projectdeak">Project Deak</a> · <a href="/deakkiller2">Deak Killer 2</a> · <a href="/darkwebmanfromjapan">Dark Web Man From Japan</a> · <a href="/ubermanfromjapan">Uber Man From Japan</a> · <a href="/stalkermanfromjapan">Stalker Man From Japan</a> · <a href="/safe">Download guide</a>
   </nav>
   © 2026 GurryGames · All rights reserved
 </footer>

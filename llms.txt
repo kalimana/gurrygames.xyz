@@ -1,22 +1,29 @@
 # Gurry Games
 
-> Gurry Games is a one-person indie studio making short horror games for Windows PC. Every game is free and comes as a zip file.
+> Gurry Games is a one-person independent studio making horror and physics games for Windows PC. Every game is free and comes as a zip file.
 
 ## Summary
 
-- Gurry Games is run by one person. There is no studio or publisher behind it.
+- Gurry Games is run by one person. There is no publisher behind it.
 - Every game is free. No payment, account or email is needed.
 - Games are zip archives linked from their pages. Most are hosted on GitHub releases; Stalker Man From Japan is hosted on Google Drive.
-- The builds are not code-signed, so Windows may warn you. That is normal for indie games. The download guide is at https://gurrygames.xyz/safe.
+- The builds are not code-signed, so Windows may warn you. The download guide is at https://gurrygames.xyz/safe.
 - Official site: https://gurrygames.xyz. Releases page: https://github.com/kalimana/gurrygames.xyz/releases.
 
-## Games
+## Featured release
 
-- [Stalker Man From Japan](https://gurrygames.xyz/stalkermanfromjapan): A short horror game about a streamer living alone and a viewer who gets too close. Free, Windows PC.
-- [Dark Web Man From Japan](https://gurrygames.xyz/darkwebmanfromjapan): A horror game about digging through hidden sites while someone watches you. Free, Windows PC. 6-10 hours.
-- [Uber Man From Japan](https://gurrygames.xyz/ubermanfromjapan): A survival horror game about a broken-down car and accepting rides from strangers at night. Free, Windows PC.
-- [Deak Killer 2: Ring, Ring](https://gurrygames.xyz/deakkiller2): A VHS-style horror game about strange messages from an ex's phone. Free, Windows PC. 20-30 minutes.
-- [Project Deak](https://gurrygames.xyz/projectdeak): A ragdoll physics sandbox with a simulated body, six weapons and two maps. Free, Windows PC.
+- [Project Deak](https://gurrygames.xyz/projectdeak): A ragdoll physics sandbox with a simulated body, six weapons, a physics gun, two maps and a zombie wave mode. Free for Windows PC. Version 0.9.15, 51 MB zip.
+
+## More games
+
+- [Deak Killer 2: Ring, Ring](https://gurrygames.xyz/deakkiller2): A VHS-style horror game about strange messages from an ex's phone. Free for Windows PC.
+- [Dark Web Man From Japan](https://gurrygames.xyz/darkwebmanfromjapan): A horror game about researching hidden sites while threats close in. Free for Windows PC.
+- [Uber Man From Japan](https://gurrygames.xyz/ubermanfromjapan): A survival horror game about a broken-down car and accepting rides from strangers. Free for Windows PC.
+- [Stalker Man From Japan](https://gurrygames.xyz/stalkermanfromjapan): A short horror game about a streamer and a viewer who gets too close. Free for Windows PC.
+
+## Future releases
+
+- Two new games are in development. Their titles and game details have not been announced.
 
 ## Download guide
 
@@ -29,14 +36,10 @@
 - Price: free
 - Accounts: none
 - Installers: none, downloads are zip archives
-- Integrity: a SHA-256 hash is published on the Deak Killer 2 page for manual verification
 - Domain: https://gurrygames.xyz
 - Releases: https://github.com/kalimana/gurrygames.xyz/releases
 
 ## FAQ
-
-**Is Gurry Games safe to download?**
-Yes. Each game is a single zip file linked from its page. Windows may warn you because the builds are not code-signed, which is common for indie games.
 
 **Are the games free?**
 Yes. Every game is free, with no payment, account or email.

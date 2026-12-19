@@ -1,0 +1,25 @@
+/* Shared refinements for the original dark red Gurry Games theme. */
+html { scroll-padding-top: 24px; }
+body { overflow-x: hidden; }
+a, button, summary { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #ff4d5e; outline-offset: 4px; }
+img { max-width: 100%; }
+header .hero { backdrop-filter: blur(2px); }
+header.topbar { display: flex; }
+section p + p { margin-top: 16px; }
+section p a, main > p a, .dl-note a { color: #ff4d5e; text-decoration: underline; text-underline-offset: 3px; }
+section ul { padding-left: 22px; line-height: 1.8; }
+footer nav a { display: inline; min-height: 32px; }
+.btn-primary, .btn-secondary, .btn { min-height: 48px; }
+.screenshots picture { display: block; }
+.screenshots img { display: block; height: auto; }
+@media (max-width: 600px) {
+  body > header:not(.topbar) { min-height: 82vh; }
+  body > header:not(.topbar) .hero { padding: 28px 22px; }
+  footer { padding: 44px 18px; }
+  footer nav { line-height: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

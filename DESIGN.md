@@ -40,7 +40,7 @@ The original gradients over hero artwork remain. They improve text readability a
 - Homepage content: maximum `1400px`, `80px` vertical section padding, `32px` horizontal gutters.
 - Game-page content: maximum `1200px`, generous section separation, and existing information grids.
 - Homepage header: sticky dark bar with the original logo and wordmark, plus compact public navigation.
-- Homepage hero: existing full-width `king.png` artwork, bottom-left copy, and one red “Browse releases” action.
+- Homepage hero: existing full-width `king.png` artwork, bottom-left copy, creator proof line, and one red “Browse releases” action.
 - Game catalogue: original responsive grid of five cover-art cards, with Project Deak first.
 - Future releases: one matching dark panel with factual status text.
 - Game heroes: existing full-height artwork backgrounds with centered dark title panels.
@@ -78,8 +78,12 @@ Existing card lift, artwork zoom, button color changes, and smooth anchor scroll
 - One homepage `h1`, semantic header/main/footer structure, and a skip link.
 - Existing game-page landmarks and native download dialogs remain.
 - Visible keyboard focus and sufficiently large primary actions.
-- Original image assets remain unchanged.
-- Explicit dimensions on homepage imagery reduce layout shift.
+- Original image assets remain unchanged, with compressed WebP copies and PNG fallbacks.
+- The hero image is preloaded and card images are lazy-loaded with explicit dimensions to reduce layout shift.
+- Homepage and download-guide metadata target “free indie horror games” and “are Gurry Games safe”.
+- Game pages keep `VideoGame`, `BreadcrumbList`, and FAQ structured data. The homepage lists all games in an `ItemList` and answers the CaseOh query in visible copy and FAQ data.
+- `llms.txt` gives AI tools a concise, current catalogue with safety, download, and creator facts.
+- `robots.txt` explicitly allows search and user-fetch crawlers. Sitemap coverage matches every public page.
 - No framework, build step, icon package, animation package, or runtime dependency is added.
 
 ## Adding another game

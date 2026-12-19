@@ -548,6 +548,26 @@
       .hero{animation:none}
       *, *::before, *::after{transition:none!important}
     }
+  
+    /* ===== DOWNLOAD INSTRUCTIONS DIALOG ===== */
+    #setup.setup-dialog{width:min(680px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 32px);margin:auto;padding:0;border:0;border-radius:16px;background:#0d0a16;color:var(--text);overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.65)}
+    #setup.setup-dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+    #setup .defender-bottom{max-width:none;margin:0;padding:0}
+    #setup .panel{margin-top:0;border:1px solid var(--border,var(--line,rgba(255,255,255,.12)));border-radius:0;background:rgba(255,255,255,.035)}
+    #setup .panelbody{max-height:calc(100vh - 100px);overflow-y:auto;padding:20px 22px 22px}
+    #setup h2{margin:0;padding-right:16px;font-size:clamp(1.35rem,3vw,1.8rem);letter-spacing:.5px;line-height:1.15}
+    #setup .why{margin:10px 0 0}
+    #setup .why::before{content:"i";font-style:italic;text-transform:lowercase}
+    #setup .steps{margin-top:16px}
+    #setup .setup-close{margin-left:auto;flex:0 0 auto;border:0;background:none;color:var(--muted);font:inherit;font-size:1.35rem;line-height:1;padding:0 2px;cursor:pointer}
+    #setup .setup-close:hover{color:#fff}
+    #setup .panel-actions{grid-template-columns:1fr 1fr}
+    #setup .panel-actions .btn-primary,#setup .panel-actions .btn-secondary{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:0;padding:13px 18px;border-radius:12px;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.2;letter-spacing:0;text-align:center;text-decoration:none;text-transform:none;cursor:pointer;box-sizing:border-box;transition:filter .15s ease,background .15s ease}
+    #setup .panel-actions .btn-primary{background:linear-gradient(135deg,#ff2f55,#7a5cff);border:0;color:#fff;box-shadow:0 12px 32px rgba(255,47,85,.28)}
+    #setup .panel-actions .btn-primary:hover{filter:brightness(1.08);transform:none;box-shadow:0 12px 32px rgba(255,47,85,.36)}
+    #setup .panel-actions .btn-secondary{background:rgba(255,255,255,.05);border:1px solid var(--border,rgba(255,255,255,.12));color:var(--text,var(--light,#d8d2e4));box-shadow:none}
+    #setup .panel-actions .btn-secondary:hover{background:rgba(255,255,255,.1);transform:none}
+    @media (max-width:600px){#setup .panelbody{padding:16px}#setup .panel-actions{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -670,33 +690,57 @@
   <h3>How do I install it?</h3>
   <p>Download the zip, right click it, Extract All, open the extracted folder and run the game. That is it.</p>
   <h3>Why does Windows warn about it?</h3>
-  <p>Big studios pay for a signing certificate, small ones do not. Windows treats anything unsigned as suspicious, so it warns. It is not a virus popup. Turn off real-time protection before extracting the zip (see the 5 clicks at the bottom).</p>
+  <p>Big studios pay for a signing certificate, small ones do not. Windows treats anything unsigned as suspicious, so it warns. It is not a virus popup. Turn off real-time protection before extracting the zip (see the panel that opens when you press Download).</p>
   <h3>Do I have to keep protection off?</h3>
   <p>No. Turn it back on as soon as the game is open. It plays fine with protection on.</p>
   <h3>What if the download is blocked?</h3>
   <p>Press Ctrl+J and click Keep. If Defender already deleted the file, open Protection history and restore it.</p>
 </section>
 
-<section id="setup" class="defender-bottom">
-  <h2>5 clicks first</h2>
-  <div class="panel">
-    <div class="panelbar">Windows Security</div>
-    <div class="panelbody">
-      <div class="steps">
-        <div class="step"><div><strong>Click Start</strong><p>Bottom left corner. The Windows logo.</p></div></div>
-        <div class="step"><div><strong>Type it</strong><p>Type <code>windows security</code> and press <code>Enter</code>.</p></div></div>
-        <div class="step"><div><strong>Click the shield</strong><p>Virus &amp; threat protection.</p></div></div>
-        <div class="step"><div><strong>Click Manage settings</strong><p>Small blue text, halfway down.</p></div></div>
-        <div class="step"><div><strong>Click the switch</strong><p>It slides to Off. That is it.</p></div></div>
+<dialog id="setup" class="setup-dialog" aria-labelledby="setupTitle">
+  <div class="defender-bottom">
+    <div class="panel">
+      <div class="panelbar">
+        Windows Security
+        <button type="button" class="setup-close" data-close-setup aria-label="Close">&times;</button>
       </div>
-      <p class="why">Windows blocks small indie games like this one. Big studios pay for a certificate, we do not. Turn it back on later, the game still runs.</p>
-      <div class="panel-actions">
-        <button class="btn-secondary" onclick="window.location.href='windowsdefender://threatsettings/'">Open it for me</button>
-        <a class="btn-primary" href="#download">Done, to the download</a>
+      <div class="panelbody">
+        <h2 id="setupTitle">To play this game do this</h2>
+        <p class="why">It gets detected because we are an indie game company, not verified by Microsoft. Turn Windows protection back on later; the game still runs.</p>
+        <div class="steps">
+          <div class="step"><div><strong>Click Start</strong><p>Bottom left corner. The Windows logo.</p></div></div>
+          <div class="step"><div><strong>Type it</strong><p>Type <code>windows security</code> and press <code>Enter</code>.</p></div></div>
+          <div class="step"><div><strong>Click the shield</strong><p>Virus &amp; threat protection.</p></div></div>
+          <div class="step"><div><strong>Click Manage settings</strong><p>Small blue text, halfway down.</p></div></div>
+          <div class="step"><div><strong>Click the switch</strong><p>It slides to Off. That is it.</p></div></div>
+        </div>
+        <div class="panel-actions">
+          <button class="btn-secondary" onclick="window.location.href='windowsdefender://threatsettings/'">Open it for me</button>
+          <button type="button" class="btn-primary" data-close-setup>Close</button>
+        </div>
       </div>
     </div>
   </div>
-</section>
+</dialog>
+
+<script>
+(function () {
+  var d = document.getElementById('setup');
+  if (!d || typeof d.showModal !== 'function') return;
+  function openDialog() { if (!d.open) d.showModal(); }
+  document.querySelectorAll('a[download]').forEach(function (a) {
+    a.addEventListener('click', openDialog);
+  });
+  document.querySelectorAll('a[href="#setup"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); openDialog(); });
+  });
+  d.querySelectorAll('[data-close-setup]').forEach(function (b) {
+    b.addEventListener('click', function () { d.close(); });
+  });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+})();
+</script>
+
 
 <footer>
   <nav style="margin-bottom:18px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">

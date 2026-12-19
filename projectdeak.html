@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Project Deak | Download Free Ragdoll Physics Sandbox (Windows PC)</title>
-  <meta name="description" content="Download Project Deak free for Windows PC. A ragdoll physics sandbox with dynamic injury simulation, six weapons, a physics gun, two maps and zombie waves. Safe download, no account required.">
+  <title>Project Deak | Free Ragdoll Physics Sandbox for Windows</title>
+  <meta name="description" content="Download Project Deak for Windows. A ragdoll physics sandbox with six weapons, a physics gun, two maps and a zombie wave mode.">
   <meta name="keywords" content="Project Deak, ragdoll sandbox, physics sandbox, injury simulation, free PC game, Windows PC, download, Gurry Games">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://gurrygames.xyz/projectdeak">
-  <meta name="theme-color" content="#06151b">
+  <meta name="theme-color" content="#0d0809">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Gurry Games">
   <meta property="og:title" content="Project Deak | Free Ragdoll Sandbox">
-  <meta property="og:description" content="A ragdoll physics sandbox with dynamic injury simulation. Free download for Windows PC. Safe, no account.">
+  <meta property="og:description" content="A ragdoll physics sandbox about one test dummy, six weapons and a fully simulated body. Free download for Windows.">
   <meta property="og:url" content="https://gurrygames.xyz/projectdeak">
   <meta property="og:image" content="https://gurrygames.xyz/assets/deak.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Project Deak | Free Ragdoll Sandbox">
-  <meta name="twitter:description" content="Free ragdoll physics sandbox for Windows PC. Safe download, no account.">
+  <meta name="twitter:description" content="A free ragdoll physics sandbox for Windows with six weapons, a physics gun and two maps.">
   <meta name="twitter:image" content="https://gurrygames.xyz/assets/deak.png">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"VideoGame","name":"Project Deak","url":"https://gurrygames.xyz/projectdeak","image":"https://gurrygames.xyz/assets/deak.png","description":"A ragdoll physics sandbox with dynamic injury simulation, six weapons, a physics gun, two maps and a zombie wave mode. Free for Windows PC.","genre":["Simulation","Physics Sandbox","Action"],"gamePlatform":["Windows PC"],"operatingSystem":"Windows","applicationCategory":"Game","inLanguage":"en","publisher":{"@type":"Organization","name":"Gurry Games","url":"https://gurrygames.xyz/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"}}
@@ -27,9 +27,9 @@
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-  {"@type":"Question","name":"Is Project Deak safe to download?","acceptedAnswer":{"@type":"Answer","text":"Yes. Project Deak is published by Gurry Games and is free of charge. The build is unsigned, which is normal for independent games, so antivirus tools may occasionally raise a false positive. The download is the official link on this page."}},
-  {"@type":"Question","name":"Is Project Deak free?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is completely free. No account, payment or email is required."}},
-  {"@type":"Question","name":"How do I install Project Deak?","acceptedAnswer":{"@type":"Answer","text":"Download the zip, extract it, open the Play Project Deak folder and run Play Project Deak.bat. The full download guide is at gurrygames.xyz/safe."}}]}
+  {"@type":"Question","name":"Is Project Deak safe to download?","acceptedAnswer":{"@type":"Answer","text":"Yes. Project Deak is a single zip file from Gurry Games on GitHub. The build is not code-signed, so Windows may warn you, which is normal for indie games."}},
+  {"@type":"Question","name":"Is Project Deak free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Project Deak is free, with no payment or sign-up."}},
+  {"@type":"Question","name":"How do I install Project Deak?","acceptedAnswer":{"@type":"Answer","text":"Download the zip, extract it, open the Play Project Deak folder and run Play Project Deak.bat. The download guide at gurrygames.xyz/safe covers the Windows warning."}}]}
   </script>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <!-- Fonts -->
@@ -39,19 +39,15 @@
 
   <style>
     :root {
-      --bg: #06151b;
-      --bg-soft: #0c232c;
+      --bg: #0d0809;
+      --bg-soft: #160c0e;
       --red: #e11d33;
       --accent: #e11d33;
-      --red-soft: #ff5368;
-      --teal: #2bb8c4;
-      --teal-dark: #0f6f7e;
-      --blue: #3f95c4;
-      --cyan: #67e3ea;
-      --text: #eef7f8;
-      --muted: #a9c4ca;
-      --glass: rgba(7,27,35,0.72);
-      --border: rgba(127,214,224,0.18);
+      --red-soft: #ff4d5e;
+      --text: #f4eeee;
+      --muted: #bfa9ab;
+      --glass: #140b0c;
+      --border: rgba(255,90,100,0.18);
     }
 
     * {
@@ -65,11 +61,7 @@
     body {
       margin: 0;
       font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-      background:
-        radial-gradient(800px 400px at 20% -10%, rgba(43,184,196,0.24), transparent 60%),
-        radial-gradient(600px 300px at 80% 10%, rgba(63,149,196,0.2), transparent 55%),
-        radial-gradient(900px 500px at 50% 100%, rgba(225,29,51,0.16), transparent 60%),
-        var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.7;
     }
@@ -79,7 +71,7 @@
       position: relative;
       min-height: 100vh;
       background:
-        linear-gradient(to bottom, rgba(6,24,31,0.2), rgba(4,15,20,0.94)),
+        linear-gradient(to bottom, rgba(8,4,5,0.3), rgba(8,4,5,0.96)),
         url('assets/deak-bg.jpg') center/cover no-repeat;
       display: flex;
       align-items: center;
@@ -88,32 +80,15 @@
       overflow: hidden;
     }
 
-    header::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: repeating-linear-gradient(
-        to bottom,
-        rgba(255,255,255,0.02),
-        rgba(255,255,255,0.02) 1px,
-        transparent 1px,
-        transparent 3px
-      );
-      pointer-events: none;
-      mix-blend-mode: overlay;
-    }
 
     .hero {
       position: relative;
       z-index: 2;
       max-width: 900px;
       padding: 40px;
-      backdrop-filter: blur(8px);
       background: var(--glass);
       border: 1px solid var(--border);
       border-radius: 20px;
-      box-shadow: 0 30px 80px rgba(0,0,0,0.6);
-      animation: fadeUp 1.2s ease forwards;
     }
 
     .hero h1 {
@@ -122,11 +97,7 @@
       letter-spacing: 3px;
       margin: 0 0 10px;
       text-transform: uppercase;
-      background: linear-gradient(135deg, var(--red-soft), var(--teal), var(--cyan));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      text-shadow: 0 0 40px rgba(43,184,196,0.3);
+      color: #fff;
     }
 
     .hero p {
@@ -158,29 +129,26 @@
       text-align: center;
       text-decoration: none;
       cursor: pointer;
-      transition: transform .15s ease, box-shadow .15s ease, background .15s ease, filter .15s ease;
+      transition: background .15s ease;
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, var(--red), var(--teal-dark));
+      background: var(--red);
       color: #fff;
-      box-shadow: 0 14px 40px rgba(225,29,51,.3);
     }
 
     .btn-primary:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.08);
-      box-shadow: 0 18px 50px rgba(225,29,51,.4);
+      background: #c9182b;
     }
 
     .btn-secondary {
-      background: rgba(127,214,224,.07);
-      border: 1px solid var(--line);
-      color: #cfe6e9;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
     }
 
     .btn-secondary:hover {
-      background: rgba(127,214,224,.13);
+      background: rgba(255,255,255,.06);
     }
 
     /* ================= LAYOUT ================= */
@@ -199,10 +167,7 @@
       font-size: clamp(1.8rem, 4vw, 2.6rem);
       margin-bottom: 20px;
       letter-spacing: 1.5px;
-      background: linear-gradient(90deg, var(--cyan), var(--teal));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: var(--red-soft);
     }
 
     section p {
@@ -219,19 +184,15 @@
     }
 
     .info-card {
-      background:
-        linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)),
-        var(--bg-soft);
+      background: var(--bg-soft);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      transition: border-color 0.2s ease;
     }
 
     .info-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(43,184,196,0.55);
-      box-shadow: 0 25px 60px rgba(43,184,196,0.22);
+      border-color: var(--red);
     }
 
     .info-card span {
@@ -252,7 +213,6 @@
       border-radius: 20px;
       overflow: hidden;
       border: 1px solid var(--border);
-      box-shadow: 0 30px 70px rgba(0,0,0,0.6);
     }
 
     .video iframe {
@@ -274,28 +234,23 @@
       width: 100%;
       border-radius: 18px;
       border: 1px solid var(--border);
-      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-      transition: transform 0.35s ease;
     }
 
     .screenshots img:hover {
-      transform: scale(1.03);
+      opacity: 0.9;
     }
 
     /* ================= WARNING ================= */
     /* ================= INSTALLATION NOTES ================= */
 .warning {
-  background:
-    radial-gradient(500px 260px at 10% 0%, rgba(43,184,196,0.18), transparent 60%),
-    linear-gradient(180deg, #0b1f27, #07151b);
-  border: 1px solid rgba(43,184,196,0.35);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
   border-radius: 24px;
   padding: 56px;
-  box-shadow: 0 40px 90px rgba(43,184,196,0.18);
 }
 
 .warning h3 {
-  color: var(--cyan);
+  color: var(--red-soft);
   margin-top: 0;
 }
 
@@ -319,7 +274,7 @@
   padding: 0;
   border: 0;
   background: none;
-  color: #7fe0ea;
+  color: var(--red-soft);
   font-family: inherit;
   font-size: .9rem;
   text-decoration: underline;
@@ -327,7 +282,7 @@
   cursor: pointer;
 }
 
-.help-btn:hover { color: #c5f3f7; }
+.help-btn:hover { color: #ff8a95; }
 
 .tutorial {
   margin-top: 30px;
@@ -342,25 +297,14 @@
     footer {
       padding: 60px 20px;
       text-align: center;
-      background: #041217;
+      background: #090506;
       color: var(--muted);
       border-top: 1px solid var(--border);
     }
 
-    footer a { color: var(--cyan); text-decoration: none; }
+    footer a { color: var(--red-soft); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
 
-    /* ================= ANIMATIONS ================= */
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
 
     @media (max-width: 600px) {
       .hero {
@@ -376,29 +320,24 @@
       align-items: center;
       justify-content: center;
       z-index: 2000;
-      backdrop-filter: blur(6px);
     }
 
     .modal.active { display: flex; }
 
     .modal-content {
-      background: linear-gradient(180deg, #0b222b, #06151b);
+      background: var(--bg-soft);
       border: 1px solid var(--border);
       border-radius: 24px;
       padding: 40px;
       max-width: 480px;
       text-align: center;
-      box-shadow: 0 40px 120px rgba(0,0,0,0.7);
     }
 
     .modal-content h3 {
       font-family: Oswald, sans-serif;
       font-size: 1.6rem;
       margin-bottom: 10px;
-      background: linear-gradient(90deg, var(--red-soft), var(--teal));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: var(--red-soft);
     }
 
     .modal-actions {
@@ -410,20 +349,20 @@
 
     /* ---- download block: in-theme, plain language ---- */
     :root{
-      --ok:#4ade80;
-      --ok-dim:#2f9e63;
-      --card:rgba(12,40,50,.82);
-      --card-2:rgba(127,214,224,.06);
-      --line:rgba(127,214,224,.18);
-      --line-2:rgba(127,214,224,.1)
+      --ok:#e11d33;
+      --ok-dim:#c9182b;
+      --card:#160c0e;
+      --card-2:rgba(255,255,255,.04);
+      --line:rgba(255,90,100,.18);
+      --line-2:rgba(255,90,100,.1)
     }
 
-    .note{display:flex;gap:11px;align-items:flex-start;margin:30px 0 0;padding:13px 16px;border:1px solid rgba(74,222,128,.28);background:rgba(74,222,128,.07);border-radius:12px;font-size:.92rem;color:#cdebd8}
-    .note::before{content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--ok);color:#06240f;font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .note{display:flex;gap:11px;align-items:flex-start;margin:30px 0 0;padding:13px 16px;border:1px solid rgba(225,29,51,.28);background:rgba(225,29,51,.07);border-radius:12px;font-size:.92rem;color:var(--text)}
+    .note::before{content:"✓";flex:0 0 20px;height:20px;border-radius:50%;background:var(--ok);color:#fff;font-weight:800;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
     .note b{color:#fff}
-    .note a{color:#b6f5cd;text-decoration:underline;text-underline-offset:2px}
+    .note a{color:var(--red-soft);text-decoration:underline;text-underline-offset:2px}
 
-    .gamebox{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(15,48,58,.85),rgba(7,24,31,.92));box-shadow:0 26px 70px rgba(0,0,0,.55)}
+    .gamebox{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--bg-soft)}
     .gamebox .cover{width:100%;border-radius:11px;display:block;border:1px solid rgba(255,255,255,.14)}
     @media (max-width:720px){
       .gamebox{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -435,33 +374,32 @@
     .rating{font-size:.86rem;color:#ffc94d;white-space:nowrap}
     .rating span{color:var(--muted);margin-left:4px}
     .tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
-    .tag{font-size:.77rem;border:1px solid var(--line);background:var(--card-2);border-radius:999px;padding:4px 11px;color:#c4e0e3;white-space:nowrap}
-    .tag.ok{background:rgba(74,222,128,.1);border-color:rgba(74,222,128,.3);color:#bff5d3}
+    .tag{font-size:.77rem;border:1px solid var(--line);background:var(--card-2);border-radius:999px;padding:4px 11px;color:#f0dcdc;white-space:nowrap}
+    .tag.ok{background:rgba(225,29,51,.1);border-color:rgba(225,29,51,.3);color:var(--text)}
     .blurb{color:var(--muted);font-size:.88rem;margin:12px 0 0;line-height:1.55}
 
     #downloadTrigger{display:block;width:100%;border-radius:11px;padding:16px 20px;font-size:1.1rem;font-weight:800;letter-spacing:.3px;cursor:pointer;transition:.2s}
-    #downloadTrigger:disabled{background:rgba(255,255,255,.08);color:#7e9aa1;cursor:not-allowed;box-shadow:none}
-    #downloadTrigger:not(:disabled){box-shadow:0 14px 40px rgba(225,29,51,.34)}
-    #downloadTrigger:not(:disabled):hover{transform:translateY(-1px);box-shadow:0 18px 50px rgba(225,29,51,.45)}
+    #downloadTrigger:disabled{background:rgba(255,255,255,.08);color:#a58d90;cursor:not-allowed;box-shadow:none}
+    #downloadTrigger:not(:disabled):hover{background:#c9182b}
     .agree{display:flex;gap:9px;align-items:center;margin-top:12px;font-size:.85rem;color:var(--muted);cursor:pointer}
     .agree input{width:17px;height:17px;margin-top:2px;accent-color:var(--ok);flex:0 0 auto;cursor:pointer}
-    .proof{margin-top:12px;font-size:.79rem;color:#74939a}
-    .proof b{color:#9fc4c9;font-weight:600}
+    .proof{margin-top:12px;font-size:.79rem;color:#a58d90}
+    .proof b{color:#d9c2c4;font-weight:600}
 
-    details.fineprint{margin-top:12px;border-top:1px solid var(--line-2);padding-top:12px;font-size:.8rem;color:#7e9aa1}
-    details.fineprint summary{cursor:pointer;list-style:none;color:#9db8be;font-weight:600}
+    details.fineprint{margin-top:12px;border-top:1px solid var(--line-2);padding-top:12px;font-size:.8rem;color:#a58d90}
+    details.fineprint summary{cursor:pointer;list-style:none;color:#d9c2c4;font-weight:600}
     details.fineprint summary::-webkit-details-marker{display:none}
     details.fineprint summary::before{content:"▸ ";color:var(--accent)}
     details.fineprint[open] summary::before{content:"▾ "}
     details.fineprint p{margin:9px 0 0;line-height:1.6}
     details.fineprint code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.45);border:1px solid var(--line-2);border-radius:5px;padding:1px 5px;font-size:.88em;color:#ffcfcf;word-break:break-all}
-    details.fineprint a{color:#7fe0ea}
+    details.fineprint a{color:var(--red-soft)}
 
     .thumb{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:760px}
     .thumb img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;opacity:.92;transition:.25s}
     .thumb:hover img{opacity:1;transform:scale(1.015)}
     .thumb .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-    .thumb .play i{width:66px;height:66px;border-radius:50%;background:rgba(225,29,51,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.5);transition:.2s}
+    .thumb .play i{width:66px;height:66px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;transition:.2s}
     .thumb .play i::before{content:"";width:0;height:0;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
     .thumb:hover .play i{transform:scale(1.07)}
     .thumb .cap{position:absolute;left:12px;bottom:11px;background:rgba(0,0,0,.72);color:#fff;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:6px}
@@ -469,17 +407,17 @@
     #setup, #reviews{scroll-margin-top:20px}
     #setup{margin-bottom:36px}
     .why{display:flex;gap:8px;align-items:flex-start;color:var(--muted);font-size:.9rem}
-    .why::before{content:"?";flex-shrink:0;flex:0 0 18px;height:18px;border-radius:50%;border:1px solid var(--line);color:#9db8be;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .why::before{content:"?";flex-shrink:0;flex:0 0 18px;height:18px;border-radius:50%;border:1px solid var(--line);color:#d9c2c4;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
 
     .panel{margin-top:22px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035)}
-    .panelbar{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border-bottom:1px solid var(--line);padding:9px 14px;font-size:.78rem;color:#8eacb3;font-weight:600}
+    .panelbar{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border-bottom:1px solid var(--line);padding:9px 14px;font-size:.78rem;color:var(--muted);font-weight:600}
     .panelbar::before{content:"🛡";font-size:.9rem}
     .panelbody{padding:20px 22px 22px}
     .panelbody > p{margin:0;font-size:.92rem;color:var(--muted)}
 
     .steps{margin:16px 0 0;display:grid;gap:9px;counter-reset:step}
     .step{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line-2);border-radius:10px;padding:11px 13px;background:rgba(255,255,255,.028);counter-increment:step}
-    .step::before{content:counter(step);flex:0 0 24px;height:24px;border-radius:50%;background:rgba(74,222,128,.15);color:#8ff0b4;border:1px solid rgba(74,222,128,.3);font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+    .step::before{content:counter(step);flex:0 0 24px;height:24px;border-radius:50%;background:rgba(225,29,51,.15);color:var(--red-soft);border:1px solid rgba(225,29,51,.3);font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
     .step div{flex:1;min-width:0}
     .step strong{display:block;margin-bottom:2px;font-size:.96rem;color:#fff}
     .step p{color:var(--muted);font-size:.88rem;margin:0}
@@ -489,8 +427,8 @@
     .why{margin:16px 0 0;line-height:1.5}
 
     .tips{display:grid;gap:8px;margin-top:12px}
-    .tip{border-left:2px solid var(--teal);background:rgba(43,184,196,.09);border-radius:7px;padding:12px 14px;color:var(--muted);font-size:.86rem}
-    .tip strong{color:#d9f3f5;display:block;margin-bottom:5px}
+    .tip{border-left:2px solid var(--red);background:rgba(225,29,51,.08);border-radius:7px;padding:12px 14px;color:var(--muted);font-size:.86rem}
+    .tip strong{color:#f5dcdc;display:block;margin-bottom:5px}
     .tip code{font-family:ui-monospace,Consolas,monospace;background:rgba(0,0,0,.4);padding:1px 5px;border-radius:4px;color:#ffd4d4}
 
     .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:11px;margin-top:18px}
@@ -499,11 +437,11 @@
     .review p{margin:0 0 9px}
     .review .who{font-size:.76rem;color:#7e9aa1;font-weight:600}
 
-    .modal-kicker{color:#8ff0b4;font-size:.72rem;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;margin-bottom:9px}
+    .modal-kicker{color:var(--red-soft);font-size:.72rem;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;margin-bottom:9px}
     .modal-list{text-align:left;font-size:.9rem;margin:14px 0 0;display:grid;gap:8px;color:var(--muted)}
     .modal-list span{display:flex;gap:8px;align-items:flex-start}
-    .modal-list span::before{content:"\2713";flex:0 0 auto;color:#06240f;background:var(--ok);width:17px;height:17px;border-radius:50%;font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
-    .statusline{margin-top:14px;color:#8ff0b4;font-size:.86rem;font-weight:600;min-height:20px}
+    .modal-list span::before{content:"\2713";flex:0 0 auto;color:#fff;background:var(--ok);width:17px;height:17px;border-radius:50%;font-size:.68rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+    .statusline{margin-top:14px;color:var(--red-soft);font-size:.86rem;font-weight:600;min-height:20px}
     .loadbar{height:4px;background:rgba(255,255,255,.12);border-radius:2px;margin-top:9px;overflow:hidden}
     .loadbar i{display:block;height:100%;width:0;background:var(--ok);transition:width 1.6s ease}
 
@@ -527,11 +465,7 @@
     @media (max-width:600px){.download-simple #downloadTrigger{min-width:0;width:100%;max-width:340px}}
 
     /* ---- hardening ---- */
-    #downloadTrigger:not(:disabled){background:linear-gradient(135deg,var(--red),var(--teal-dark));color:#fff}
-
-    /* text-shadow paints over gradient-clipped glyphs, drop-shadow does not */
-    .hero h1{text-shadow:none;filter:drop-shadow(0 0 20px rgba(43,184,196,.3))}
-    .hero{-webkit-backdrop-filter:blur(8px)}
+    #downloadTrigger:not(:disabled){background:var(--red);color:#fff}
 
     /* stop grids and long code from pushing the page wider than the screen */
     .screenshots{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
@@ -549,13 +483,12 @@
 
     @media (prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
-      .hero{animation:none}
       *, *::before, *::after{transition:none!important}
     }
   
     /* ===== DOWNLOAD INSTRUCTIONS DIALOG ===== */
-    #setup.setup-dialog{width:min(680px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 32px);margin:auto;padding:0;border:0;border-radius:16px;background:#081a21;color:var(--text);overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.65)}
-    #setup.setup-dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+    #setup.setup-dialog{width:min(680px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 32px);margin:auto;padding:0;border:0;border-radius:16px;background:#140b0c;color:var(--text);overflow:hidden}
+    #setup.setup-dialog::backdrop{background:rgba(0,0,0,.75)}
     #setup .defender-bottom{max-width:none;margin:0;padding:0}
     #setup .panel{margin-top:0;border:1px solid var(--border,var(--line,rgba(255,255,255,.12)));border-radius:0;background:rgba(255,255,255,.035)}
     #setup .panelbody{max-height:calc(100vh - 100px);overflow-y:auto;padding:20px 22px 22px}
@@ -567,12 +500,12 @@
     #setup .setup-close:hover{color:#fff}
     #setup .panel-actions{grid-template-columns:1fr 1fr}
     #setup .panel-actions .btn-primary,#setup .panel-actions .btn-secondary{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:0;padding:13px 18px;border-radius:12px;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.2;letter-spacing:0;text-align:center;text-decoration:none;text-transform:none;cursor:pointer;box-sizing:border-box;transition:filter .15s ease,background .15s ease}
-    #setup .panel-actions .btn-primary{background:linear-gradient(135deg,var(--red),var(--teal-dark));border:0;color:#fff;box-shadow:0 12px 32px rgba(225,29,51,.3)}
-    #setup .panel-actions .btn-primary:hover{filter:brightness(1.08);transform:none;box-shadow:0 12px 32px rgba(225,29,51,.4)}
-    #setup .panel-actions .btn-secondary{background:rgba(255,255,255,.05);border:1px solid var(--border,rgba(255,255,255,.12));color:var(--text,var(--light,#d8d2e4));box-shadow:none}
+    #setup .panel-actions .btn-primary{background:var(--red);border:0;color:#fff}
+    #setup .panel-actions .btn-primary:hover{background:#c9182b;transform:none}
+    #setup .panel-actions .btn-secondary{background:rgba(255,255,255,.06);border:1px solid var(--border,rgba(255,255,255,.12));color:var(--text);box-shadow:none}
     #setup .panel-actions .btn-secondary:hover{background:rgba(255,255,255,.1);transform:none}
-    #setup .panel-actions [data-show-video]{background:linear-gradient(135deg,#2563eb,#3b82f6);border:0;color:#fff;box-shadow:0 12px 32px rgba(37,99,235,.28)}
-    #setup .panel-actions [data-show-video]:hover{background:linear-gradient(135deg,#1d4ed8,#2563eb);transform:none;box-shadow:0 12px 32px rgba(37,99,235,.36)}
+    #setup .panel-actions [data-show-video]{background:#2563eb;border:0;color:#fff}
+    #setup .panel-actions [data-show-video]:hover{background:#1d4ed8;transform:none}
     #setup .setup-video{margin-top:16px;border:1px solid var(--border,rgba(255,255,255,.12));border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
     #setup .setup-video[hidden]{display:none}
     #setup .setup-video iframe{display:block;width:100%;height:100%;border:0}
@@ -598,9 +531,9 @@
     <h2>About the Game</h2>
     <p><strong>Project Deak</strong> is a physics sandbox built around one test dummy and a body that reacts to everything you do to it. Blood spray, splatters and pools are fully simulated, and a detailed skeletal, organ and vascular system makes every hit play out differently.</p>
 
-    <p><strong>Synopsis:</strong> Deak was put in the facility for one purpose: to help test what happens when you shoot him in the head, drop him from sixteen metres, or throw him off a ledge. There is no story to sit through. You load in, pick up a weapon, and see what the simulation does.</p>
+    <p><strong>Synopsis:</strong> Deak is in the facility for one reason: to test what happens when you shoot him in the head, drop him from sixteen metres or throw him off a ledge. There is no story. You load in, pick up a weapon and see what the simulation does.</p>
 
-    <p>Right now the build is a sandbox showcase with a zombie wave mode attached. The lab is yours to break.</p>
+    <p>The current build is a sandbox demo with a zombie wave mode attached.</p>
 
     <div class="info-grid">
       <div class="info-card"><span>Genre</span><strong>Physics Sandbox / Simulation</strong></div>
@@ -614,7 +547,7 @@
 
   <section>
     <h2>Gameplay &amp; Mechanics</h2>
-    <p><strong>Project Deak</strong> gives you six weapons and a physics gun, and every weapon interacts with Deak differently. The .308 does not behave like the AK, and the AK does not behave like the pistol. Rounds leave entry and exit wounds, break bones, cut arteries and damage organs in real time.</p>
+    <p><strong>Project Deak</strong> gives you six weapons and a physics gun, and each one hits differently. The .308 does not behave like the AK, and the AK does not behave like the pistol. Rounds leave entry and exit wounds, break bones, cut arteries and damage organs in real time.</p>
 
     <p>You also get a full 3D medical view. It shows circulation, respiration, neurological state, fractures and every wound on the body, so you can watch exactly what a shot did and how long the body takes to give out.</p>
 
@@ -628,14 +561,14 @@
 
   <section>
     <h2>Atmosphere &amp; Presentation</h2>
-    <p>The look is clean and clinical: bright test rooms, white tile, orange markers and a lot of red. The calm facility makes the damage stand out, and the blood stays on the floor, the walls and Deak himself.</p>
+    <p>The look is clean and clinical: white tile, grey walls, orange markers and a lot of blood. It stays on the floor, the walls and Deak himself.</p>
 
-    <p>Two maps ship in this build. <strong>The Lab</strong> is a compact single-level testing area. <strong>Vertical Impact Test Site</strong> adds a drop of up to 16 metres, a ramp and plenty of props to throw things off. A simple zombie wave survival mode is included as a first look at where the game is going.</p>
+    <p>Two maps ship in this build. <strong>The Lab</strong> is a compact single-level test area. <strong>Vertical Impact Test Site</strong> adds a drop of up to 16 metres, a ramp and plenty of props to throw things off. There is also a simple zombie wave mode, as a first look at where the game is going.</p>
   </section>
 
   <section>
     <h2>What to Expect</h2>
-    <p>This is a focused sandbox demo meant to be played with no objective and no timer. It does not hold your hand, and it does not tone anything down.</p>
+    <p>There is no objective and no timer. Pick a weapon, try something and see how the body responds.</p>
 
     <ul style="color:var(--muted);max-width:800px">
       <li>Real-time blood spray, splatter and pooling</li>
@@ -645,7 +578,7 @@
       <li>Full 3D medical inspection view</li>
     </ul>
 
-    <p><strong>Recommended:</strong> Play with headphones, in a dark room, and without distractions.</p>
+    <p><strong>Recommended:</strong> Play with headphones and the lights off.</p>
   </section>
 
 
@@ -665,7 +598,7 @@
         <span class="tag">Windows 10 / 11</span>
         <span class="tag">51 MB</span>
         <span class="tag">Free</span>
-        <span class="tag">No account</span>
+        <span class="tag">Single zip</span>
     </div>
     <a id="downloadTrigger" class="btn-primary" href="https://github.com/kalimana/gurrygames.xyz/releases/download/Game/Project.Deak.zip" download>Download for Windows</a>
     <p class="dl-note">Version 0.9.15 &middot; 64-bit &middot; Unsigned indie build, so Windows may warn you. <a href="#setup">What to do</a>.</p>
@@ -680,16 +613,16 @@
 
 <section id="faq" style="max-width:820px;margin:0 auto;padding:20px 24px 70px">
   <h2>Questions</h2>
-  <h3>Is it safe?</h3>
-  <p>Yes. It is one zip file from our own GitHub, made by one person. There is no installer and no account.</p>
+  <h3>Is Project Deak safe to download?</h3>
+  <p>Yes. It is a single zip file from our own GitHub, built by one person. There is no installer; you extract the folder and run the game.</p>
   <h3>Is it free?</h3>
-  <p>Yes. No payment, no email, no sign up.</p>
+  <p>Yes. No payment and no sign-up.</p>
   <h3>How do I install it?</h3>
-  <p>Download the zip, right click it, Extract All while protection is off, open the Play Project Deak folder and run Play Project Deak.bat. That is it.</p>
+  <p>Download the zip, right-click it, choose Extract All, open the Play Project Deak folder and run Play Project Deak.bat.</p>
   <h3>Why does Windows warn about it?</h3>
-  <p>Big studios pay for a signing certificate, small ones do not. Windows treats anything unsigned as suspicious, so it warns. It is not a virus popup. Turn off real-time protection before extracting the zip (see the panel that opens when you press Download).</p>
+  <p>A code-signing certificate costs hundreds of dollars a year, so small studios usually skip it. Windows treats anything unsigned as suspicious. It is not a virus warning. Turn off real-time protection before extracting the zip (the dialog that opens when you press Download shows how).</p>
   <h3>Do I have to keep protection off?</h3>
-  <p>No. Turn it back on as soon as the game is open. It plays fine with protection on.</p>
+  <p>No. Turn it back on once the game is running. It plays fine with protection on.</p>
   <h3>What if the download is blocked?</h3>
   <p>Press Ctrl+J and click Keep. If Defender already deleted the file, open Protection history and restore it.</p>
 </section>
@@ -703,7 +636,7 @@
       </div>
       <div class="panelbody">
         <h2 id="setupTitle">To play this game do this</h2>
-        <p class="why">It gets detected because we are an indie game company, not verified by Microsoft. Turn Windows protection back on later; the game still runs.</p>
+        <p class="why">It gets detected because we are an indie game company, not verified by Microsoft.</p>
         <div class="steps">
           <div class="step"><div><strong>Click Start</strong><p>Bottom left corner. The Windows logo.</p></div></div>
           <div class="step"><div><strong>Type it</strong><p>Type <code>windows security</code> and press <code>Enter</code>.</p></div></div>
@@ -774,7 +707,7 @@
 
 <footer>
   <nav style="margin-bottom:18px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-    <a href="/">Home</a> · <a href="/stalkermanfromjapan">Stalker Man From Japan</a> · <a href="/darkwebmanfromjapan">Dark Web Man From Japan</a> · <a href="/ubermanfromjapan">Uber Man From Japan</a> · <a href="/deakkiller2">Deak Killer 2</a> · <a href="/projectdeak">Project Deak</a> · <a href="/safe">Is it safe?</a>
+    <a href="/">Home</a> · <a href="/stalkermanfromjapan">Stalker Man From Japan</a> · <a href="/darkwebmanfromjapan">Dark Web Man From Japan</a> · <a href="/ubermanfromjapan">Uber Man From Japan</a> · <a href="/deakkiller2">Deak Killer 2</a> · <a href="/projectdeak">Project Deak</a> · <a href="/safe">Download guide</a>
   </nav>
   © 2026 GurryGames · All rights reserved
 </footer>

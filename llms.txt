@@ -16,6 +16,7 @@
 - [Dark Web Man From Japan](https://gurrygames.xyz/darkwebmanfromjapan): Deep-web paranoia horror. Free, Windows PC.
 - [Uber Man From Japan](https://gurrygames.xyz/ubermanfromjapan): Night-road survival horror. Free, Windows PC.
 - [Deak Killer 2: Ring, Ring](https://gurrygames.xyz/deakkiller2): VHS-style psychological horror. Free, Windows PC.
+- [Project Deak](https://gurrygames.xyz/projectdeak): Ragdoll physics sandbox with dynamic injury simulation. Free, Windows PC.
 
 ## Safety
 
